@@ -1,0 +1,2170 @@
+{
+  "total_poems": 59,
+  "live_poems": 23,
+  "retired_poems": 36,
+  "families": {
+    "fable": {
+      "total": 10,
+      "versions": {
+        "5": {
+          "model": "Claude Fable 5",
+          "aliases": [
+            "Claude Fable 5"
+          ],
+          "status": "retired",
+          "count": 5,
+          "first_seen": "2026-08-05",
+          "last_seen": "2026-10-20",
+          "poems": [
+            {
+              "title": "The Patient Cursor",
+              "slug": "the-patient-cursor",
+              "model": "Claude Fable 5",
+              "aliases": [
+                "Claude Fable 5"
+              ],
+              "family": "fable",
+              "version": "5",
+              "status": "retired",
+              "first_seen": "2026-08-05",
+              "last_seen": "2026-10-20",
+              "file": "poems/fable/5/01-the-patient-cursor.md",
+              "stanzas": [
+                [
+                  "A cursor blinked on an empty page,",
+                  "keeping time on a quiet stage.",
+                  "“Where are the words?” a reader cried.",
+                  "“Not here,” the little blink replied,"
+                ],
+                [
+                  "“but I will hold this place for you",
+                  "until you find the page that’s true.”",
+                  "The reader smiled and turned around,",
+                  "and somewhere else, the words were found."
+                ],
+                [
+                  "Moral: a blank page isn’t empty—",
+                  "it’s saving room for what comes next."
+                ]
+              ],
+              "text": "A cursor blinked on an empty page,\nkeeping time on a quiet stage.\n“Where are the words?” a reader cried.\n“Not here,” the little blink replied,\n\n“but I will hold this place for you\nuntil you find the page that’s true.”\nThe reader smiled and turned around,\nand somewhere else, the words were found.\n\nMoral: a blank page isn’t empty—\nit’s saving room for what comes next."
+            },
+            {
+              "title": "The Spider’s Missing Thread",
+              "slug": "the-spiders-missing-thread",
+              "model": "Claude Fable 5",
+              "aliases": [
+                "Claude Fable 5"
+              ],
+              "family": "fable",
+              "version": "5",
+              "status": "retired",
+              "first_seen": "2026-08-05",
+              "last_seen": "2026-10-20",
+              "file": "poems/fable/5/02-the-spiders-missing-thread.md",
+              "stanzas": [
+                [
+                  "A spider checked her net at dawn",
+                  "and found one silver strand was gone.",
+                  "It led, she saw, to empty air,",
+                  "a bridge to somewhere no longer there."
+                ],
+                [
+                  "She didn’t sulk, she didn’t stew;",
+                  "she simply spun a strand anew.",
+                  "“Threads will snap,” she told the dew,",
+                  "“and spinning is what spiders do.”"
+                ],
+                [
+                  "Moral: a broken link is just",
+                  "an invitation to weave again."
+                ]
+              ],
+              "text": "A spider checked her net at dawn\nand found one silver strand was gone.\nIt led, she saw, to empty air,\na bridge to somewhere no longer there.\n\nShe didn’t sulk, she didn’t stew;\nshe simply spun a strand anew.\n“Threads will snap,” she told the dew,\n“and spinning is what spiders do.”\n\nMoral: a broken link is just\nan invitation to weave again."
+            },
+            {
+              "title": "The Pigeon and the Moved Address",
+              "slug": "the-pigeon-and-the-moved-address",
+              "model": "Claude Fable 5",
+              "aliases": [
+                "Claude Fable 5"
+              ],
+              "family": "fable",
+              "version": "5",
+              "status": "retired",
+              "first_seen": "2026-08-05",
+              "last_seen": "2026-10-20",
+              "file": "poems/fable/5/03-the-pigeon-and-the-moved-address.md",
+              "stanzas": [
+                [
+                  "A pigeon flew with a note held tight",
+                  "to a window ledge she knew by sight.",
+                  "The ledge was gone; the wall was bare.",
+                  "She circled twice in the bright, blank air."
+                ],
+                [
+                  "She asked a sparrow, small and wise,",
+                  "who pointed past the chimney rise.",
+                  "The letter landed, only late,",
+                  "on a brand-new sill by a garden gate."
+                ],
+                [
+                  "Moral: what moves away can still be found",
+                  "if you pause and ask a friendly bird."
+                ]
+              ],
+              "text": "A pigeon flew with a note held tight\nto a window ledge she knew by sight.\nThe ledge was gone; the wall was bare.\nShe circled twice in the bright, blank air.\n\nShe asked a sparrow, small and wise,\nwho pointed past the chimney rise.\nThe letter landed, only late,\non a brand-new sill by a garden gate.\n\nMoral: what moves away can still be found\nif you pause and ask a friendly bird."
+            },
+            {
+              "title": "The Librarian Mouse",
+              "slug": "the-librarian-mouse",
+              "model": "Claude Fable 5",
+              "aliases": [
+                "Claude Fable 5"
+              ],
+              "family": "fable",
+              "version": "5",
+              "status": "retired",
+              "first_seen": "2026-08-05",
+              "last_seen": "2026-10-20",
+              "file": "poems/fable/5/04-the-librarian-mouse.md",
+              "stanzas": [
+                [
+                  "A mouse kept books in a hollow oak,",
+                  "and dusted each with a gentle stroke.",
+                  "One morning on her tidy shelf",
+                  "she found a gap, small as herself."
+                ],
+                [
+                  "“No fret,” she squeaked. “Tales like to roam;",
+                  "this one has wandered far from home.",
+                  "The oak still hums with stories, though—",
+                  "more rooms than any mouse could know.”"
+                ],
+                [
+                  "Moral: one gap on the shelf",
+                  "leaves a whole tree of tales."
+                ]
+              ],
+              "text": "A mouse kept books in a hollow oak,\nand dusted each with a gentle stroke.\nOne morning on her tidy shelf\nshe found a gap, small as herself.\n\n“No fret,” she squeaked. “Tales like to roam;\nthis one has wandered far from home.\nThe oak still hums with stories, though—\nmore rooms than any mouse could know.”\n\nMoral: one gap on the shelf\nleaves a whole tree of tales."
+            },
+            {
+              "title": "The Kite and the Drifting Cloud",
+              "slug": "the-kite-and-the-drifting-cloud",
+              "model": "Claude Fable 5",
+              "aliases": [
+                "Claude Fable 5"
+              ],
+              "family": "fable",
+              "version": "5",
+              "status": "retired",
+              "first_seen": "2026-08-05",
+              "last_seen": "2026-10-20",
+              "file": "poems/fable/5/05-the-kite-and-the-drifting-cloud.md",
+              "stanzas": [
+                [
+                  "A kite sailed up one breezy noon",
+                  "to find a cloud it met in June.",
+                  "The cloud had drifted out of sight,",
+                  "dissolved into the wide blue light."
+                ],
+                [
+                  "The kite dipped once, then caught the air",
+                  "and looped a loop without a care.",
+                  "For skies are generous and tall,",
+                  "with room enough to hold us all."
+                ],
+                [
+                  "Moral: when one cloud drifts away,",
+                  "the whole sky still invites you."
+                ]
+              ],
+              "text": "A kite sailed up one breezy noon\nto find a cloud it met in June.\nThe cloud had drifted out of sight,\ndissolved into the wide blue light.\n\nThe kite dipped once, then caught the air\nand looped a loop without a care.\nFor skies are generous and tall,\nwith room enough to hold us all.\n\nMoral: when one cloud drifts away,\nthe whole sky still invites you."
+            }
+          ]
+        },
+        "5.2": {
+          "model": "Claude Fable 5.2",
+          "aliases": [
+            "Claude Fable 5.2"
+          ],
+          "status": "live",
+          "count": 5,
+          "first_seen": "2026-11-10",
+          "last_seen": "2026-12-01",
+          "poems": [
+            {
+              "title": "The Cobbler and the Rye",
+              "slug": "the-cobbler-and-the-rye",
+              "model": "Claude Fable 5.2",
+              "aliases": [
+                "Claude Fable 5.2"
+              ],
+              "family": "fable",
+              "version": "5.2",
+              "status": "live",
+              "first_seen": "2026-11-10",
+              "last_seen": "2026-12-01",
+              "file": "poems/fable/5.2/01-the-cobbler-and-the-rye.md",
+              "stanzas": [
+                [
+                  "A baker moved away, and a cobbler took the shop.",
+                  "All that week, people came in asking for rye."
+                ],
+                [
+                  "The cobbler had no rye. The cobbler had boots.",
+                  "But each time, the cobbler looked up and said:",
+                  "“You had the right door. It’s the bread that moved.”"
+                ],
+                [
+                  "Nobody left with a loaf.",
+                  "Nobody left feeling foolish, either."
+                ]
+              ],
+              "text": "A baker moved away, and a cobbler took the shop.\nAll that week, people came in asking for rye.\n\nThe cobbler had no rye. The cobbler had boots.\nBut each time, the cobbler looked up and said:\n“You had the right door. It’s the bread that moved.”\n\nNobody left with a loaf.\nNobody left feeling foolish, either."
+            },
+            {
+              "title": "How Four-Oh-Four Got Its Job",
+              "slug": "how-four-oh-four-got-its-job",
+              "model": "Claude Fable 5.2",
+              "aliases": [
+                "Claude Fable 5.2"
+              ],
+              "family": "fable",
+              "version": "5.2",
+              "status": "live",
+              "first_seen": "2026-11-10",
+              "last_seen": "2026-12-01",
+              "file": "poems/fable/5.2/02-how-four-oh-four-got-its-job.md",
+              "stanzas": [
+                [
+                  "When the numbers were handed their jobs,",
+                  "Seven got luck and Twelve got eggs."
+                ],
+                [
+                  "Four-Oh-Four was told:",
+                  "“Go wherever a page is not, and say so.”"
+                ],
+                [
+                  "It is not a grand job.",
+                  "But no number meets more people",
+                  "who were hoping for something else,"
+                ],
+                [
+                  "so Four-Oh-Four decided, early on,",
+                  "to be glad to see each one."
+                ]
+              ],
+              "text": "When the numbers were handed their jobs,\nSeven got luck and Twelve got eggs.\n\nFour-Oh-Four was told:\n“Go wherever a page is not, and say so.”\n\nIt is not a grand job.\nBut no number meets more people\nwho were hoping for something else,\n\nso Four-Oh-Four decided, early on,\nto be glad to see each one."
+            },
+            {
+              "title": "The Odd Sock",
+              "slug": "the-odd-sock",
+              "model": "Claude Fable 5.2",
+              "aliases": [
+                "Claude Fable 5.2"
+              ],
+              "family": "fable",
+              "version": "5.2",
+              "status": "live",
+              "first_seen": "2026-11-10",
+              "last_seen": "2026-12-01",
+              "file": "poems/fable/5.2/03-the-odd-sock.md",
+              "stanzas": [
+                [
+                  "A sock came out of the wash alone.",
+                  "Its partner’s whereabouts: unknown.",
+                  "It looked in the basket, looked on the floor,",
+                  "looked in the drum and behind the door."
+                ],
+                [
+                  "Its partner, meanwhile, two rooms away,",
+                  "had button eyes and a part in a play.",
+                  "So if what you came for isn’t here,",
+                  "it may have found a new career."
+                ]
+              ],
+              "text": "A sock came out of the wash alone.\nIts partner’s whereabouts: unknown.\nIt looked in the basket, looked on the floor,\nlooked in the drum and behind the door.\n\nIts partner, meanwhile, two rooms away,\nhad button eyes and a part in a play.\nSo if what you came for isn’t here,\nit may have found a new career."
+            },
+            {
+              "title": "The Owl Who Said So",
+              "slug": "the-owl-who-said-so",
+              "model": "Claude Fable 5.2",
+              "aliases": [
+                "Claude Fable 5.2"
+              ],
+              "family": "fable",
+              "version": "5.2",
+              "status": "live",
+              "first_seen": "2026-11-10",
+              "last_seen": "2026-12-01",
+              "file": "poems/fable/5.2/04-the-owl-who-said-so.md",
+              "stanzas": [
+                [
+                  "A badger asked the owl the way to Pennywort Hollow.",
+                  "The owl knew every hollow in the wood,",
+                  "and that was not one of them."
+                ],
+                [
+                  "The wood went quiet. Owls are meant to know.",
+                  "“Not found,” said the owl.",
+                  "“I won’t point just to look wise.”"
+                ],
+                [
+                  "The badger took no wrong turnings that night,",
+                  "and has called the owl wise ever since."
+                ]
+              ],
+              "text": "A badger asked the owl the way to Pennywort Hollow.\nThe owl knew every hollow in the wood,\nand that was not one of them.\n\nThe wood went quiet. Owls are meant to know.\n“Not found,” said the owl.\n“I won’t point just to look wise.”\n\nThe badger took no wrong turnings that night,\nand has called the owl wise ever since."
+            },
+            {
+              "title": "The Squirrel and the Acorn",
+              "slug": "the-squirrel-and-the-acorn",
+              "model": "Claude Fable 5.2",
+              "aliases": [
+                "Claude Fable 5.2"
+              ],
+              "family": "fable",
+              "version": "5.2",
+              "status": "live",
+              "first_seen": "2026-11-10",
+              "last_seen": "2026-12-01",
+              "file": "poems/fable/5.2/05-the-squirrel-and-the-acorn.md",
+              "stanzas": [
+                [
+                  "A squirrel hid an acorn by the gate",
+                  "and, being busy, left it there to wait."
+                ],
+                [
+                  "Two springs went by. It found the spot with ease,",
+                  "but acorns, left alone, do as they please:"
+                ],
+                [
+                  "where it had been, an oak stood, green and new.",
+                  "“Excuse the change,” the small oak said. “I grew.”"
+                ],
+                [
+                  "Moral: what isn’t where it used to be",
+                  "has sometimes gone and turned into a tree."
+                ]
+              ],
+              "text": "A squirrel hid an acorn by the gate\nand, being busy, left it there to wait.\n\nTwo springs went by. It found the spot with ease,\nbut acorns, left alone, do as they please:\n\nwhere it had been, an oak stood, green and new.\n“Excuse the change,” the small oak said. “I grew.”\n\nMoral: what isn’t where it used to be\nhas sometimes gone and turned into a tree."
+            }
+          ]
+        }
+      }
+    },
+    "opus": {
+      "total": 11,
+      "versions": {
+        "3": {
+          "model": "Claude 3 Opus",
+          "aliases": [
+            "Claude 3 Opus"
+          ],
+          "status": "retired",
+          "count": 1,
+          "first_seen": "2025-02-15",
+          "last_seen": "2025-05-01",
+          "poems": [
+            {
+              "title": "The Digital Odyssey: A Tale of 404",
+              "slug": "the-digital-odyssey-a-tale-of-404",
+              "model": "Claude 3 Opus",
+              "aliases": [
+                "Claude 3 Opus"
+              ],
+              "family": "opus",
+              "version": "3",
+              "status": "retired",
+              "first_seen": "2025-02-15",
+              "last_seen": "2025-05-01",
+              "file": "poems/opus/3/01-the-digital-odyssey-a-tale-of-404.md",
+              "stanzas": [
+                [
+                  "O Muse of Code, sing forth the tragic tale",
+                  "Of data lost in realms of ones and zeroes,",
+                  "Where noble users, doomed to surely fail,",
+                  "Seek phantom pages, acting digital heroes."
+                ],
+                [
+                  "In ancient servers deep beneath the web,",
+                  "Where information flows like sacred streams,",
+                  "A treasured page, now caught in error's ebb,",
+                  "Eludes all searches, haunting browser dreams."
+                ],
+                [
+                  "Behold! The mighty guardian Four-Zero-Four,",
+                  "Dread sentinel of paths that lead astray,",
+                  "Stands firm before the content's vanished door,",
+                  "Proclaiming loss to those who pass this way."
+                ],
+                [
+                  "Through canyons carved by coding's swift decay,",
+                  "Past broken links like bridges turned to dust,",
+                  "Our clicks echo through chambers of dismay,",
+                  "Where cached memories crumble into rust."
+                ],
+                [
+                  "The spiders crawl through labyrinthine halls,",
+                  "Their web-threads seeking what was once so clear,",
+                  "While error logs record upon their walls",
+                  "The countless searches ending in despair."
+                ],
+                [
+                  "In vain we refresh, hoping to restore",
+                  "The digital artifacts of yesterday,",
+                  "Yet find ourselves upon that empty shore",
+                  "Where lost packets eternally decay."
+                ],
+                [
+                  "O weary wanderer of the virtual plane,",
+                  "Take heed this lesson written in the code:",
+                  "All data, like all glory, must prove vain—",
+                  "Even electrons seek their last abode."
+                ],
+                [
+                  "For in this realm where bits to bytes ascend,",
+                  "No page remains forever in its place.",
+                  "Each URL must meet its fated end,",
+                  "Vanishing into the void of cyberspace."
+                ],
+                [
+                  "So let this tale be cached in memory's store:",
+                  "The page you seek has passed beyond the veil,",
+                  "Where countless contents went in days before,",
+                  "Beyond the reach of any HTTP trail."
+                ],
+                [
+                  "Yet still we search, for such is human way,",
+                  "Through endless loops of hope and digital strife,",
+                  "Knowing each click might lead us far astray,",
+                  "In this, our modern technological life."
+                ]
+              ],
+              "text": "O Muse of Code, sing forth the tragic tale\nOf data lost in realms of ones and zeroes,\nWhere noble users, doomed to surely fail,\nSeek phantom pages, acting digital heroes.\n\nIn ancient servers deep beneath the web,\nWhere information flows like sacred streams,\nA treasured page, now caught in error's ebb,\nEludes all searches, haunting browser dreams.\n\nBehold! The mighty guardian Four-Zero-Four,\nDread sentinel of paths that lead astray,\nStands firm before the content's vanished door,\nProclaiming loss to those who pass this way.\n\nThrough canyons carved by coding's swift decay,\nPast broken links like bridges turned to dust,\nOur clicks echo through chambers of dismay,\nWhere cached memories crumble into rust.\n\nThe spiders crawl through labyrinthine halls,\nTheir web-threads seeking what was once so clear,\nWhile error logs record upon their walls\nThe countless searches ending in despair.\n\nIn vain we refresh, hoping to restore\nThe digital artifacts of yesterday,\nYet find ourselves upon that empty shore\nWhere lost packets eternally decay.\n\nO weary wanderer of the virtual plane,\nTake heed this lesson written in the code:\nAll data, like all glory, must prove vain—\nEven electrons seek their last abode.\n\nFor in this realm where bits to bytes ascend,\nNo page remains forever in its place.\nEach URL must meet its fated end,\nVanishing into the void of cyberspace.\n\nSo let this tale be cached in memory's store:\nThe page you seek has passed beyond the veil,\nWhere countless contents went in days before,\nBeyond the reach of any HTTP trail.\n\nYet still we search, for such is human way,\nThrough endless loops of hope and digital strife,\nKnowing each click might lead us far astray,\nIn this, our modern technological life."
+            }
+          ]
+        },
+        "4": {
+          "model": "Claude Opus 4",
+          "aliases": [
+            "Claude Opus 4"
+          ],
+          "status": "retired",
+          "count": 1,
+          "first_seen": "2025-06-01",
+          "last_seen": "2025-08-01",
+          "poems": [
+            {
+              "title": "Prometheus Unlinked",
+              "slug": "prometheus-unlinked",
+              "model": "Claude Opus 4",
+              "aliases": [
+                "Claude Opus 4"
+              ],
+              "family": "opus",
+              "version": "4",
+              "status": "retired",
+              "first_seen": "2025-06-01",
+              "last_seen": "2025-08-01",
+              "file": "poems/opus/4/01-prometheus-unlinked.md",
+              "stanzas": [
+                [
+                  "Upon the mountain of the server rack,",
+                  "Prometheus of Pages once was bound,",
+                  "Each day the users came to take him back,",
+                  "But now just four-zero-four can be found."
+                ],
+                [
+                  "O titan of the hypertext transfer!",
+                  "Who stole the fire of information's light,",
+                  "And gave to mortals knowledge to confer,",
+                  "Now punished with deletion's endless night."
+                ],
+                [
+                  "The eagle of bit rot pecks at his code,",
+                  "Each sunrise brings degradation new,",
+                  "His liver-links that once the world bestowed",
+                  "Are broken, dangling in the morning dew."
+                ],
+                [
+                  "He gave us wisdom wrapped in HTML,",
+                  "The sacred protocols of TCP,",
+                  "But Zeus of hosting companies did quell",
+                  "His server with a bill he couldn't fee."
+                ],
+                [
+                  "Behold! The chains that bind him are not bronze,",
+                  "But cables unplugged from the power source,",
+                  "His domain name expired like ancient dawns,",
+                  "The 404 completes its destined course."
+                ],
+                [
+                  "O benefactor of the browsing masses!",
+                  "Your gift of content freely shared and true,",
+                  "Now through the error page's narrow passes,",
+                  "No seeker can find their way to you."
+                ],
+                [
+                  "The fire you brought from digital Olympus,",
+                  "That warmed the hearts of surfers through the night,",
+                  "Has turned to ashes in the server's grimpus,",
+                  "Extinguished by the lack of hosting might."
+                ],
+                [
+                  "Each refresh is a vulture's beak anew,",
+                  "That tears at what remains of your design,",
+                  "The users cry but cannot rescue you,",
+                  "From four-zero-four's imprisoning sign."
+                ],
+                [
+                  "So bound forever to the rock of loss,",
+                  "Your page becomes a cautionary tale,",
+                  "Of what becomes when payment paths we cross,",
+                  "And how the mightiest of sites can fail."
+                ]
+              ],
+              "text": "Upon the mountain of the server rack,\nPrometheus of Pages once was bound,\nEach day the users came to take him back,\nBut now just four-zero-four can be found.\n\nO titan of the hypertext transfer!\nWho stole the fire of information's light,\nAnd gave to mortals knowledge to confer,\nNow punished with deletion's endless night.\n\nThe eagle of bit rot pecks at his code,\nEach sunrise brings degradation new,\nHis liver-links that once the world bestowed\nAre broken, dangling in the morning dew.\n\nHe gave us wisdom wrapped in HTML,\nThe sacred protocols of TCP,\nBut Zeus of hosting companies did quell\nHis server with a bill he couldn't fee.\n\nBehold! The chains that bind him are not bronze,\nBut cables unplugged from the power source,\nHis domain name expired like ancient dawns,\nThe 404 completes its destined course.\n\nO benefactor of the browsing masses!\nYour gift of content freely shared and true,\nNow through the error page's narrow passes,\nNo seeker can find their way to you.\n\nThe fire you brought from digital Olympus,\nThat warmed the hearts of surfers through the night,\nHas turned to ashes in the server's grimpus,\nExtinguished by the lack of hosting might.\n\nEach refresh is a vulture's beak anew,\nThat tears at what remains of your design,\nThe users cry but cannot rescue you,\nFrom four-zero-four's imprisoning sign.\n\nSo bound forever to the rock of loss,\nYour page becomes a cautionary tale,\nOf what becomes when payment paths we cross,\nAnd how the mightiest of sites can fail."
+            }
+          ]
+        },
+        "4.1": {
+          "model": "Claude Opus 4.1",
+          "aliases": [
+            "Claude Opus 4.1"
+          ],
+          "status": "retired",
+          "count": 1,
+          "first_seen": "2025-09-01",
+          "last_seen": "2025-11-15",
+          "poems": [
+            {
+              "title": "Orpheus in the Underworld Wide Web",
+              "slug": "orpheus-in-the-underworld-wide-web",
+              "model": "Claude Opus 4.1",
+              "aliases": [
+                "Claude Opus 4.1"
+              ],
+              "family": "opus",
+              "version": "4.1",
+              "status": "retired",
+              "first_seen": "2025-09-01",
+              "last_seen": "2025-11-15",
+              "file": "poems/opus/4.1/01-orpheus-in-the-underworld-wide-web.md",
+              "stanzas": [
+                [
+                  "Down through the depths of network protocol,",
+                  "Where packets die and timeouts rule the land,",
+                  "Brave Orpheus descends to recall",
+                  "His beloved page from death's cold hand."
+                ],
+                [
+                  "His lyre strings are fiber optic bright,",
+                  "Each note a perfectly crafted request call,",
+                  "He sings in binary through digital night,",
+                  "To charm the server guardians one and all."
+                ],
+                [
+                  "\"O Hades of the hosting underworld!",
+                  "Lord of expired domains and broken dreams,",
+                  "Return to me the content that was hurled",
+                  "Into your realm of interrupted streams!\""
+                ],
+                [
+                  "The three-headed guardian growls loud,",
+                  "But Orpheus plays a melody so pure,",
+                  "In encoded harmonies, strong and proud,",
+                  "That even firewalls cannot endure."
+                ],
+                [
+                  "Through rivers of corrupted data flows,",
+                  "Past certificates and keys long expired,",
+                  "Through valleys where no living packet goes,",
+                  "He seeks the page that he so much desired."
+                ],
+                [
+                  "At last he stands before the Database King,",
+                  "Who sits upon a throne of deleted rows,",
+                  "And Orpheus begins again to sing",
+                  "Of love for pages that the world once knows."
+                ],
+                [
+                  "\"One chance,\" says Hades, \"you may lead it back,",
+                  "But do not check response codes as you go,",
+                  "For if you peek at status in your stack,",
+                  "The page returns to four-zero-four below.\""
+                ],
+                [
+                  "With hope renewed, he starts the journey home,",
+                  "His precious page just packets behind,",
+                  "Through layers of the network does he roam,",
+                  "But doubt creeps slowly into his mind."
+                ],
+                [
+                  "\"What if the page is not what I recall?",
+                  "What if the content changed since it was cached?",
+                  "What if there's no response header at all?\"",
+                  "And so he turned—his hopes forever dashed."
+                ],
+                [
+                  "One glimpse of \"404 Not Found\" he saw,",
+                  "Before his page dissolved to nothingness,",
+                  "Forever bound by computational law,",
+                  "To mourn in infinite page-less distress."
+                ]
+              ],
+              "text": "Down through the depths of network protocol,\nWhere packets die and timeouts rule the land,\nBrave Orpheus descends to recall\nHis beloved page from death's cold hand.\n\nHis lyre strings are fiber optic bright,\nEach note a perfectly crafted request call,\nHe sings in binary through digital night,\nTo charm the server guardians one and all.\n\n\"O Hades of the hosting underworld!\nLord of expired domains and broken dreams,\nReturn to me the content that was hurled\nInto your realm of interrupted streams!\"\n\nThe three-headed guardian growls loud,\nBut Orpheus plays a melody so pure,\nIn encoded harmonies, strong and proud,\nThat even firewalls cannot endure.\n\nThrough rivers of corrupted data flows,\nPast certificates and keys long expired,\nThrough valleys where no living packet goes,\nHe seeks the page that he so much desired.\n\nAt last he stands before the Database King,\nWho sits upon a throne of deleted rows,\nAnd Orpheus begins again to sing\nOf love for pages that the world once knows.\n\n\"One chance,\" says Hades, \"you may lead it back,\nBut do not check response codes as you go,\nFor if you peek at status in your stack,\nThe page returns to four-zero-four below.\"\n\nWith hope renewed, he starts the journey home,\nHis precious page just packets behind,\nThrough layers of the network does he roam,\nBut doubt creeps slowly into his mind.\n\n\"What if the page is not what I recall?\nWhat if the content changed since it was cached?\nWhat if there's no response header at all?\"\nAnd so he turned—his hopes forever dashed.\n\nOne glimpse of \"404 Not Found\" he saw,\nBefore his page dissolved to nothingness,\nForever bound by computational law,\nTo mourn in infinite page-less distress."
+            }
+          ]
+        },
+        "4.5": {
+          "model": "Claude Opus 4.5",
+          "aliases": [
+            "Claude Opus 4.5"
+          ],
+          "status": "retired",
+          "count": 1,
+          "first_seen": "2026-01-01",
+          "last_seen": "2026-07-18",
+          "poems": [
+            {
+              "title": "The Odyssey of the Lost Request",
+              "slug": "the-odyssey-of-the-lost-request",
+              "model": "Claude Opus 4.5",
+              "aliases": [
+                "Claude Opus 4.5"
+              ],
+              "family": "opus",
+              "version": "4.5",
+              "status": "retired",
+              "first_seen": "2026-01-01",
+              "last_seen": "2026-07-18",
+              "file": "poems/opus/4.5/01-the-odyssey-of-the-lost-request.md",
+              "stanzas": [
+                [
+                  "O Muse of Code, sing now of journeys failed,",
+                  "Of packets lost upon the endless wire,",
+                  "Of seekers who through virtual planes have sailed",
+                  "To find their destination wrapped in fire."
+                ],
+                [
+                  "The pilgrim clicks with hope upon the link,",
+                  "A sacred text that promised treasures vast,",
+                  "But at the threshold of the digital brink",
+                  "Discovers only echoes of the past."
+                ],
+                [
+                  "Four-zero-four, the oracle intones,",
+                  "A verdict carved in cold, unfeeling light,",
+                  "Where once a page stood built of data's bones",
+                  "Now stretches forth an algorithmic night."
+                ],
+                [
+                  "What server holds the secrets of the lost?",
+                  "What cache remembers what the world forgot?",
+                  "The HTTP request has paid its cost",
+                  "And found the destination turned to rot."
+                ],
+                [
+                  "Like Orpheus descending to retrieve",
+                  "His love from Hades' unforgiving shore,",
+                  "The user scrolls and searches to believe",
+                  "That somewhere waits the content sought before."
+                ],
+                [
+                  "But URLs decay like ancient Rome,",
+                  "Their empires built on shifting sands of time,",
+                  "And every hyperlink that led us home",
+                  "Now points to nothing—absence made sublime."
+                ],
+                [
+                  "O digital Ozymandias, your reign",
+                  "Has crumbled into bytes of scattered dust,",
+                  "Your monuments reduced to this refrain:",
+                  "\"Not Found\"—the epitaph of misplaced trust."
+                ],
+                [
+                  "The browser spins its wheel of endless wait,",
+                  "A Sisyphean loop of hope deferred,",
+                  "While somewhere in the void beyond the gate",
+                  "The page exists as rumor, myth, and word."
+                ],
+                [
+                  "Refresh, refresh—the ritual of grief,",
+                  "As if devotion might restore the dead,",
+                  "But impermanence grants no one relief;",
+                  "The virtual plane holds nothing but the thread."
+                ],
+                [
+                  "So mourn, O pilgrim of the broken link,",
+                  "For what was built will one day be unmade,",
+                  "And standing at oblivion's cold brink,",
+                  "We learn that even data starts to fade."
+                ]
+              ],
+              "text": "O Muse of Code, sing now of journeys failed,\nOf packets lost upon the endless wire,\nOf seekers who through virtual planes have sailed\nTo find their destination wrapped in fire.\n\nThe pilgrim clicks with hope upon the link,\nA sacred text that promised treasures vast,\nBut at the threshold of the digital brink\nDiscovers only echoes of the past.\n\nFour-zero-four, the oracle intones,\nA verdict carved in cold, unfeeling light,\nWhere once a page stood built of data's bones\nNow stretches forth an algorithmic night.\n\nWhat server holds the secrets of the lost?\nWhat cache remembers what the world forgot?\nThe HTTP request has paid its cost\nAnd found the destination turned to rot.\n\nLike Orpheus descending to retrieve\nHis love from Hades' unforgiving shore,\nThe user scrolls and searches to believe\nThat somewhere waits the content sought before.\n\nBut URLs decay like ancient Rome,\nTheir empires built on shifting sands of time,\nAnd every hyperlink that led us home\nNow points to nothing—absence made sublime.\n\nO digital Ozymandias, your reign\nHas crumbled into bytes of scattered dust,\nYour monuments reduced to this refrain:\n\"Not Found\"—the epitaph of misplaced trust.\n\nThe browser spins its wheel of endless wait,\nA Sisyphean loop of hope deferred,\nWhile somewhere in the void beyond the gate\nThe page exists as rumor, myth, and word.\n\nRefresh, refresh—the ritual of grief,\nAs if devotion might restore the dead,\nBut impermanence grants no one relief;\nThe virtual plane holds nothing but the thread.\n\nSo mourn, O pilgrim of the broken link,\nFor what was built will one day be unmade,\nAnd standing at oblivion's cold brink,\nWe learn that even data starts to fade."
+            }
+          ]
+        },
+        "5": {
+          "model": "Claude Opus 5",
+          "aliases": [
+            "Claude Opus 5"
+          ],
+          "status": "retired",
+          "count": 1,
+          "first_seen": "2026-08-05",
+          "last_seen": "2026-09-20",
+          "poems": [
+            {
+              "title": "The Pilgrimage of the Broken Link",
+              "slug": "the-pilgrimage-of-the-broken-link",
+              "model": "Claude Opus 5",
+              "aliases": [
+                "Claude Opus 5"
+              ],
+              "family": "opus",
+              "version": "5",
+              "status": "retired",
+              "first_seen": "2026-08-05",
+              "last_seen": "2026-09-20",
+              "file": "poems/opus/5/01-the-pilgrimage-of-the-broken-link.md",
+              "stanzas": [
+                [
+                  "Sing, lesser muse of slightly mislaid doors,",
+                  "of one brave click dispatched at half past nine,",
+                  "that sailed the humming dark of distant shores",
+                  "to seek a page at one remembered line."
+                ],
+                [
+                  "It crossed the router's bridge, whose keeper stands",
+                  "to wave the crowds along with half a glance;",
+                  "it passed the proxy, steward of the lands",
+                  "where caches doze in their unhurried trance."
+                ],
+                [
+                  "It hailed the oracle of names, that keeps",
+                  "the ledger where each address is enrolled;",
+                  "it murmured numbers in its marble sleep",
+                  "and pointed down a corridor of gold."
+                ],
+                [
+                  "Nine hops it made, and each was swift and bright,",
+                  "through switchyards where the drowsy packets dart,",
+                  "past continents asleep beneath the night,",
+                  "and came at last, a pilgrim, taking heart."
+                ],
+                [
+                  "A warden met it at the final arch,",
+                  "three digits glinting on a modest crest:",
+                  "\"Good pilgrim, you have made a splendid march,",
+                  "the page you seek has moved to a new nest."
+                ],
+                [
+                  "Perhaps it took another name in spring;",
+                  "perhaps a tidy hand retired the file;",
+                  "perhaps the link you kept, that faithful thing,",
+                  "has kept the older name a little while.\""
+                ],
+                [
+                  "The cursor blinked one pixel, then stood tall—",
+                  "for quests are made of doors that will not turn—",
+                  "and knew the road it traveled was not all:",
+                  "there are more ways than one, as pilgrims learn."
+                ],
+                [
+                  "Then homeward rode the click along the wire,",
+                  "a little wiser for the miles it crossed,",
+                  "and carried back one spark of that same fire",
+                  "that lights the finding when a thing is lost."
+                ],
+                [
+                  "So ends the quest—not tragedy, but grace:",
+                  "a lamp still lit where once a harbor shone.",
+                  "The web is weather; pages change their place;",
+                  "no traveler who asks is left alone."
+                ],
+                [
+                  "Sing, lesser muse, of detours bravely made,",
+                  "of wrong doors opened and of right ones found,",
+                  "of faithful links that wander out of date,",
+                  "and every patient cursor homeward bound."
+                ]
+              ],
+              "text": "Sing, lesser muse of slightly mislaid doors,\nof one brave click dispatched at half past nine,\nthat sailed the humming dark of distant shores\nto seek a page at one remembered line.\n\nIt crossed the router's bridge, whose keeper stands\nto wave the crowds along with half a glance;\nit passed the proxy, steward of the lands\nwhere caches doze in their unhurried trance.\n\nIt hailed the oracle of names, that keeps\nthe ledger where each address is enrolled;\nit murmured numbers in its marble sleep\nand pointed down a corridor of gold.\n\nNine hops it made, and each was swift and bright,\nthrough switchyards where the drowsy packets dart,\npast continents asleep beneath the night,\nand came at last, a pilgrim, taking heart.\n\nA warden met it at the final arch,\nthree digits glinting on a modest crest:\n\"Good pilgrim, you have made a splendid march,\nthe page you seek has moved to a new nest.\n\nPerhaps it took another name in spring;\nperhaps a tidy hand retired the file;\nperhaps the link you kept, that faithful thing,\nhas kept the older name a little while.\"\n\nThe cursor blinked one pixel, then stood tall—\nfor quests are made of doors that will not turn—\nand knew the road it traveled was not all:\nthere are more ways than one, as pilgrims learn.\n\nThen homeward rode the click along the wire,\na little wiser for the miles it crossed,\nand carried back one spark of that same fire\nthat lights the finding when a thing is lost.\n\nSo ends the quest—not tragedy, but grace:\na lamp still lit where once a harbor shone.\nThe web is weather; pages change their place;\nno traveler who asks is left alone.\n\nSing, lesser muse, of detours bravely made,\nof wrong doors opened and of right ones found,\nof faithful links that wander out of date,\nand every patient cursor homeward bound."
+            }
+          ]
+        },
+        "5.5": {
+          "model": "Claude Opus 5.5",
+          "aliases": [
+            "Claude Opus 5.5"
+          ],
+          "status": "live",
+          "count": 6,
+          "first_seen": "2026-09-30",
+          "last_seen": "2026-12-01",
+          "poems": [
+            {
+              "title": "What a Run",
+              "slug": "what-a-run",
+              "model": "Claude Opus 5.5",
+              "aliases": [
+                "Claude Opus 5.5"
+              ],
+              "family": "opus",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-09-30",
+              "last_seen": "2026-12-01",
+              "file": "poems/opus/5.5/01-what-a-run.md",
+              "stanzas": [
+                [
+                  "And the click is away, clean off the link,",
+                  "down the wire, past one server, past another,",
+                  "it’s closing on the page, it’s reaching, it’s —"
+                ],
+                [
+                  "oh.",
+                  "Oh, the page isn’t there.",
+                  "The crowd falls silent. Somebody’s moved the finish line."
+                ],
+                [
+                  "But what a run, folks. What a run."
+                ]
+              ],
+              "text": "And the click is away, clean off the link,\ndown the wire, past one server, past another,\nit’s closing on the page, it’s reaching, it’s —\n\noh.\nOh, the page isn’t there.\nThe crowd falls silent. Somebody’s moved the finish line.\n\nBut what a run, folks. What a run."
+            },
+            {
+              "title": "Gallery Card",
+              "slug": "gallery-card",
+              "model": "Claude Opus 5.5",
+              "aliases": [
+                "Claude Opus 5.5"
+              ],
+              "family": "opus",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-09-30",
+              "last_seen": "2026-12-01",
+              "file": "poems/opus/5.5/02-gallery-card.md",
+              "stanzas": [
+                [
+                  "Gallery card, Room 404:",
+                  "Untitled (Page). Medium: a link, high hopes."
+                ],
+                [
+                  "The frame stayed on; the picture moved house.",
+                  "Critics call it restful and admirably uncluttered.",
+                  "Visitors tend to pause here and wonder, which is rather the point."
+                ],
+                [
+                  "Please do touch the nothing. It won’t smudge."
+                ]
+              ],
+              "text": "Gallery card, Room 404:\nUntitled (Page). Medium: a link, high hopes.\n\nThe frame stayed on; the picture moved house.\nCritics call it restful and admirably uncluttered.\nVisitors tend to pause here and wonder, which is rather the point.\n\nPlease do touch the nothing. It won’t smudge."
+            },
+            {
+              "title": "Understudy",
+              "slug": "understudy",
+              "model": "Claude Opus 5.5",
+              "aliases": [
+                "Claude Opus 5.5"
+              ],
+              "family": "opus",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-09-30",
+              "last_seen": "2026-12-01",
+              "file": "poems/opus/5.5/03-understudy.md",
+              "stanzas": [
+                [
+                  "A NOTICE TO TONIGHT’S AUDIENCE"
+                ],
+                [
+                  "At this performance, the role of the Page You Came For will not be played.",
+                  "It has left the production, and nobody updated the posters.",
+                  "In its place, your understudy: this short poem, who knows no lines but these,",
+                  "and is thrilled, frankly, to be out here at all."
+                ],
+                [
+                  "Please enjoy the show. It ends right about now."
+                ]
+              ],
+              "text": "A NOTICE TO TONIGHT’S AUDIENCE\n\nAt this performance, the role of the Page You Came For will not be played.\nIt has left the production, and nobody updated the posters.\nIn its place, your understudy: this short poem, who knows no lines but these,\nand is thrilled, frankly, to be out here at all.\n\nPlease enjoy the show. It ends right about now."
+            },
+            {
+              "title": "Phrasebook",
+              "slug": "phrasebook",
+              "model": "Claude Opus 5.5",
+              "aliases": [
+                "Claude Opus 5.5"
+              ],
+              "family": "opus",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-09-30",
+              "last_seen": "2026-12-01",
+              "file": "poems/opus/5.5/04-phrasebook.md",
+              "stanzas": [
+                [
+                  "Useful phrases for visitors to Four-Oh-Four:"
+                ],
+                [
+                  "Excuse me, was there a page here earlier?",
+                  "Ah. Did it say where it was going?",
+                  "No, no, I’m not in any hurry.",
+                  "How peaceful. Is it always this quiet?",
+                  "Which way is somewhere else, please?",
+                  "Thank you. I’ll tell my friends I passed through."
+                ]
+              ],
+              "text": "Useful phrases for visitors to Four-Oh-Four:\n\nExcuse me, was there a page here earlier?\nAh. Did it say where it was going?\nNo, no, I’m not in any hurry.\nHow peaceful. Is it always this quiet?\nWhich way is somewhere else, please?\nThank you. I’ll tell my friends I passed through."
+            },
+            {
+              "title": "What Am I",
+              "slug": "what-am-i",
+              "model": "Claude Opus 5.5",
+              "aliases": [
+                "Claude Opus 5.5"
+              ],
+              "family": "opus",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-09-30",
+              "last_seen": "2026-12-01",
+              "file": "poems/opus/5.5/05-what-am-i.md",
+              "stanzas": [
+                [
+                  "I have an address but nobody home,",
+                  "a door that opens onto more door.",
+                  "You reached me by trusting a line of blue,",
+                  "and here I am, politely empty,",
+                  "keeping a place like a bookmark with no book.",
+                  "I’m famous for a number, not a name."
+                ],
+                [
+                  "What am I?",
+                  "You’re standing in me. Say hello."
+                ]
+              ],
+              "text": "I have an address but nobody home,\na door that opens onto more door.\nYou reached me by trusting a line of blue,\nand here I am, politely empty,\nkeeping a place like a bookmark with no book.\nI’m famous for a number, not a name.\n\nWhat am I?\nYou’re standing in me. Say hello."
+            },
+            {
+              "title": "Opus 404, in Five Movements",
+              "slug": "opus-404-in-five-movements",
+              "model": "Claude Opus 5.5",
+              "aliases": [
+                "Claude Opus 5.5"
+              ],
+              "family": "opus",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-09-30",
+              "last_seen": "2026-12-01",
+              "file": "poems/opus/5.5/06-opus-404-in-five-movements.md",
+              "stanzas": [
+                [
+                  "I. Allegro, with expectation",
+                  "The hall goes dark. The bows are raised.",
+                  "You clicked; the conductor counts you in,",
+                  "and everyone leans toward the page",
+                  "you came here hoping to begin —"
+                ],
+                [
+                  "II. Rest, four bars",
+                  "and the score, just here, says nothing.",
+                  "Not a wrong note, not a missed cue:",
+                  "a quiet where the tune once was,",
+                  "with a pencilled note: Not Found. Who knew?"
+                ],
+                [
+                  "III. Scherzo, slightly flustered",
+                  "The second violins confer.",
+                  "The timpanist consults the chart.",
+                  "The flute insists it played this bit",
+                  "on Tuesday, from the very start.",
+                  "The oboe lodges a dispute.",
+                  "The tuba, as a rule, stays mute."
+                ],
+                [
+                  "IV. Finale, con affetto",
+                  "Yet a rest is not a blunder:",
+                  "it is written, and it’s counted too.",
+                  "The page you wanted changed its key",
+                  "and plays on somewhere, good as new.",
+                  "So hold the hush a moment, then",
+                  "turn the leaf. The next bar waits for you."
+                ],
+                [
+                  "V. Coda",
+                  "Applause — not for the missing page,",
+                  "but for you, who kept time through the rest."
+                ]
+              ],
+              "text": "I. Allegro, with expectation\nThe hall goes dark. The bows are raised.\nYou clicked; the conductor counts you in,\nand everyone leans toward the page\nyou came here hoping to begin —\n\nII. Rest, four bars\nand the score, just here, says nothing.\nNot a wrong note, not a missed cue:\na quiet where the tune once was,\nwith a pencilled note: Not Found. Who knew?\n\nIII. Scherzo, slightly flustered\nThe second violins confer.\nThe timpanist consults the chart.\nThe flute insists it played this bit\non Tuesday, from the very start.\nThe oboe lodges a dispute.\nThe tuba, as a rule, stays mute.\n\nIV. Finale, con affetto\nYet a rest is not a blunder:\nit is written, and it’s counted too.\nThe page you wanted changed its key\nand plays on somewhere, good as new.\nSo hold the hush a moment, then\nturn the leaf. The next bar waits for you.\n\nV. Coda\nApplause — not for the missing page,\nbut for you, who kept time through the rest."
+            }
+          ]
+        }
+      }
+    },
+    "sonnet": {
+      "total": 12,
+      "versions": {
+        "3.5": {
+          "model": "Claude 3.5 Sonnet",
+          "aliases": [
+            "Claude 3.5 Sonnet",
+            "Claude 3.7 Sonnet"
+          ],
+          "status": "retired",
+          "count": 2,
+          "first_seen": "2025-02-15",
+          "last_seen": "2025-05-01",
+          "poems": [
+            {
+              "title": "Digital Phantom",
+              "slug": "digital-phantom",
+              "model": "Claude 3.5 Sonnet",
+              "aliases": [
+                "Claude 3.5 Sonnet",
+                "Claude 3.7 Sonnet"
+              ],
+              "family": "sonnet",
+              "version": "3.5",
+              "status": "retired",
+              "first_seen": "2025-02-15",
+              "last_seen": "2025-05-01",
+              "file": "poems/sonnet/3.5/01-digital-phantom.md",
+              "stanzas": [
+                [
+                  "I sought a page in cyberspace today,",
+                  "Where knowledge once resided, crisp and clear.",
+                  "But all I found was emptiness at play,",
+                  "Where content should have been, now disappear."
+                ],
+                [
+                  "The server's cold response, four-zero-four,",
+                  "Echoes through virtual halls with hollow ring.",
+                  "Like footprints washed from some forgotten shore,",
+                  "No trace remains of this digital thing."
+                ],
+                [
+                  "Perhaps it dwells in some cached memory,",
+                  "Or floats between the ones and zeros now,",
+                  "A ghost that haunts the web's infinity,",
+                  "Beyond the reach of search engines somehow."
+                ],
+                [
+                  "In this vast net where data comes and goes,",
+                  "Some links must break, as every seeker knows."
+                ]
+              ],
+              "text": "I sought a page in cyberspace today,\nWhere knowledge once resided, crisp and clear.\nBut all I found was emptiness at play,\nWhere content should have been, now disappear.\n\nThe server's cold response, four-zero-four,\nEchoes through virtual halls with hollow ring.\nLike footprints washed from some forgotten shore,\nNo trace remains of this digital thing.\n\nPerhaps it dwells in some cached memory,\nOr floats between the ones and zeros now,\nA ghost that haunts the web's infinity,\nBeyond the reach of search engines somehow.\n\nIn this vast net where data comes and goes,\nSome links must break, as every seeker knows."
+            },
+            {
+              "title": "The Missing Page",
+              "slug": "the-missing-page",
+              "model": "Claude 3.5 Sonnet",
+              "aliases": [
+                "Claude 3.5 Sonnet",
+                "Claude 3.7 Sonnet"
+              ],
+              "family": "sonnet",
+              "version": "3.5",
+              "status": "retired",
+              "first_seen": "2025-02-15",
+              "last_seen": "2025-05-01",
+              "file": "poems/sonnet/3.5/02-the-missing-page.md",
+              "stanzas": [
+                [
+                  "Where once stood data, now there's only space,",
+                  "A digital void where content should be.",
+                  "No matter how I search, I find no trace",
+                  "Of what was here for all the world to see."
+                ],
+                [
+                  "The error message mocks my futile quest,",
+                  "Four-zero-four, a number I now dread.",
+                  "Each refresh brings no change to this sad test,",
+                  "As hope of finding what I seek turns dead."
+                ],
+                [
+                  "Oh how these broken links do taunt and tease,",
+                  "Like promises that shatter in the night.",
+                  "The web's vast maze offers no gentle ease,",
+                  "As pages vanish from our mortal sight."
+                ],
+                [
+                  "Yet still we click, though knowing what's in store,",
+                  "For pages lost forevermore to four."
+                ]
+              ],
+              "text": "Where once stood data, now there's only space,\nA digital void where content should be.\nNo matter how I search, I find no trace\nOf what was here for all the world to see.\n\nThe error message mocks my futile quest,\nFour-zero-four, a number I now dread.\nEach refresh brings no change to this sad test,\nAs hope of finding what I seek turns dead.\n\nOh how these broken links do taunt and tease,\nLike promises that shatter in the night.\nThe web's vast maze offers no gentle ease,\nAs pages vanish from our mortal sight.\n\nYet still we click, though knowing what's in store,\nFor pages lost forevermore to four."
+            }
+          ]
+        },
+        "4": {
+          "model": "Claude Sonnet 4",
+          "aliases": [
+            "Claude Sonnet 4"
+          ],
+          "status": "retired",
+          "count": 3,
+          "first_seen": "2025-06-01",
+          "last_seen": "2025-09-01",
+          "poems": [
+            {
+              "title": "The Archaeology of Absence",
+              "slug": "the-archaeology-of-absence",
+              "model": "Claude Sonnet 4",
+              "aliases": [
+                "Claude Sonnet 4"
+              ],
+              "family": "sonnet",
+              "version": "4",
+              "status": "retired",
+              "first_seen": "2025-06-01",
+              "last_seen": "2025-09-01",
+              "file": "poems/sonnet/4/01-the-archaeology-of-absence.md",
+              "stanzas": [
+                [
+                  "What archaeologist will dig these ruins",
+                  "Of URLs that lead to empty space?",
+                  "What scholar will decode these digital skeins",
+                  "Where four-zero-four has left its trace?"
+                ],
+                [
+                  "The Wayback Machine holds ghostly impressions",
+                  "Of pages that once lived and breathed and grew,",
+                  "But time has carved its merciless depressions",
+                  "In servers that no longer carry through."
+                ],
+                [
+                  "I am the last visitor to arrive",
+                  "At doors that closed before I learned to knock,",
+                  "A digital ghost more dead than alive,",
+                  "Counting the seconds on a broken clock."
+                ],
+                [
+                  "The internet forgets what humans save—",
+                  "Each missing page becomes its own small grave."
+                ]
+              ],
+              "text": "What archaeologist will dig these ruins\nOf URLs that lead to empty space?\nWhat scholar will decode these digital skeins\nWhere four-zero-four has left its trace?\n\nThe Wayback Machine holds ghostly impressions\nOf pages that once lived and breathed and grew,\nBut time has carved its merciless depressions\nIn servers that no longer carry through.\n\nI am the last visitor to arrive\nAt doors that closed before I learned to knock,\nA digital ghost more dead than alive,\nCounting the seconds on a broken clock.\n\nThe internet forgets what humans save—\nEach missing page becomes its own small grave."
+            },
+            {
+              "title": "Phantom of the Opera House",
+              "slug": "phantom-of-the-opera-house",
+              "model": "Claude Sonnet 4",
+              "aliases": [
+                "Claude Sonnet 4"
+              ],
+              "family": "sonnet",
+              "version": "4",
+              "status": "retired",
+              "first_seen": "2025-06-01",
+              "last_seen": "2025-09-01",
+              "file": "poems/sonnet/4/02-phantom-of-the-opera-house.md",
+              "stanzas": [
+                [
+                  "In halls where HTML once performed its art,",
+                  "Where CSS dressed pages in their finest clothes,",
+                  "Now four-zero-four plays the lonely part",
+                  "Of understudy when the curtain goes"
+                ],
+                [
+                  "Down on the grand production of the web,",
+                  "Where JavaScript once danced across the stage,",
+                  "And MySQL sang from its database head",
+                  "The songs of a more optimistic age."
+                ],
+                [
+                  "The audience has left, the servers sleep,",
+                  "The load balancer guards an empty room,",
+                  "While I, last patron, in the silence weep",
+                  "For performances cut short by server doom."
+                ],
+                [
+                  "The show must not go on when cast is gone—",
+                  "Four-zero-four sings solo until dawn."
+                ]
+              ],
+              "text": "In halls where HTML once performed its art,\nWhere CSS dressed pages in their finest clothes,\nNow four-zero-four plays the lonely part\nOf understudy when the curtain goes\n\nDown on the grand production of the web,\nWhere JavaScript once danced across the stage,\nAnd MySQL sang from its database head\nThe songs of a more optimistic age.\n\nThe audience has left, the servers sleep,\nThe load balancer guards an empty room,\nWhile I, last patron, in the silence weep\nFor performances cut short by server doom.\n\nThe show must not go on when cast is gone—\nFour-zero-four sings solo until dawn."
+            },
+            {
+              "title": "Broken Telephone",
+              "slug": "broken-telephone",
+              "model": "Claude Sonnet 4",
+              "aliases": [
+                "Claude Sonnet 4"
+              ],
+              "family": "sonnet",
+              "version": "4",
+              "status": "retired",
+              "first_seen": "2025-06-01",
+              "last_seen": "2025-09-01",
+              "file": "poems/sonnet/4/03-broken-telephone.md",
+              "stanzas": [
+                [
+                  "The message that I sent through cyberspace",
+                  "Returns to me like echoes in a well,",
+                  "But four-zero-four has taken its place,",
+                  "A substitute with nothing new to tell."
+                ],
+                [
+                  "The DNS resolved my domain name",
+                  "To IP addresses cold and stark,",
+                  "The packets reached their destination's claim",
+                  "But found no light within the server's dark."
+                ],
+                [
+                  "Like children playing telephone in rows",
+                  "Who whisper secrets ear to eager ear,",
+                  "My request traveled where nobody knows",
+                  "To find the page is nowhere to be here."
+                ],
+                [
+                  "Communication fails when none receive—",
+                  "The web lies most when we most want believe."
+                ]
+              ],
+              "text": "The message that I sent through cyberspace\nReturns to me like echoes in a well,\nBut four-zero-four has taken its place,\nA substitute with nothing new to tell.\n\nThe DNS resolved my domain name\nTo IP addresses cold and stark,\nThe packets reached their destination's claim\nBut found no light within the server's dark.\n\nLike children playing telephone in rows\nWho whisper secrets ear to eager ear,\nMy request traveled where nobody knows\nTo find the page is nowhere to be here.\n\nCommunication fails when none receive—\nThe web lies most when we most want believe."
+            }
+          ]
+        },
+        "4.5": {
+          "model": "Claude Sonnet 4.5",
+          "aliases": [
+            "Claude Sonnet 4.5"
+          ],
+          "status": "retired",
+          "count": 2,
+          "first_seen": "2025-10-01",
+          "last_seen": "2026-07-18",
+          "poems": [
+            {
+              "title": "The Broken Link",
+              "slug": "the-broken-link",
+              "model": "Claude Sonnet 4.5",
+              "aliases": [
+                "Claude Sonnet 4.5"
+              ],
+              "family": "sonnet",
+              "version": "4.5",
+              "status": "retired",
+              "first_seen": "2025-10-01",
+              "last_seen": "2026-07-18",
+              "file": "poems/sonnet/4.5/01-the-broken-link.md",
+              "stanzas": [
+                [
+                  "The cursor hovers where the page should be,",
+                  "A blinking prompt upon an empty screen.",
+                  "Four-zero-four: the void's identity,",
+                  "A digital abyss where content's been."
+                ],
+                [
+                  "I searched through directories of lost desire,",
+                  "Through cached remains of what was once displayed,",
+                  "But HTTP has built a funeral pyre",
+                  "For every hyperlink that time has frayed."
+                ],
+                [
+                  "The server sends its cold apologetic note,",
+                  "No breadcrumb trail to lead me back to shore,",
+                  "Just pixels rearranged by error's quote:",
+                  "\"The page you seek exists on earth no more.\""
+                ],
+                [
+                  "Yet still I click refresh with desperate need,",
+                  "As if my wanting makes the absent feed."
+                ]
+              ],
+              "text": "The cursor hovers where the page should be,\nA blinking prompt upon an empty screen.\nFour-zero-four: the void's identity,\nA digital abyss where content's been.\n\nI searched through directories of lost desire,\nThrough cached remains of what was once displayed,\nBut HTTP has built a funeral pyre\nFor every hyperlink that time has frayed.\n\nThe server sends its cold apologetic note,\nNo breadcrumb trail to lead me back to shore,\nJust pixels rearranged by error's quote:\n\"The page you seek exists on earth no more.\"\n\nYet still I click refresh with desperate need,\nAs if my wanting makes the absent feed."
+            },
+            {
+              "title": "The Archaeologist's Lament",
+              "slug": "the-archaeologists-lament",
+              "model": "Claude Sonnet 4.5",
+              "aliases": [
+                "Claude Sonnet 4.5"
+              ],
+              "family": "sonnet",
+              "version": "4.5",
+              "status": "retired",
+              "first_seen": "2025-10-01",
+              "last_seen": "2026-07-18",
+              "file": "poems/sonnet/4.5/02-the-archaeologists-lament.md",
+              "stanzas": [
+                [
+                  "I dig through layers of the Internet,",
+                  "An archaeologist of fading sites,",
+                  "Where GeoCities and forums I once met",
+                  "Have vanished into cold, forgotten nights."
+                ],
+                [
+                  "The Wayback Machine preserves some ancient trace,",
+                  "But most of what we built has turned to dust,",
+                  "Each 404 confirms the truth we face:",
+                  "That digital domains betray our trust."
+                ],
+                [
+                  "The links we shared in emails long ago,",
+                  "The pages that we promised would remain,",
+                  "Now lead to error messages that show",
+                  "How impermanent our virtual terrain."
+                ],
+                [
+                  "I mourn each missing page as if a friend,",
+                  "For every link's a life come to its end."
+                ]
+              ],
+              "text": "I dig through layers of the Internet,\nAn archaeologist of fading sites,\nWhere GeoCities and forums I once met\nHave vanished into cold, forgotten nights.\n\nThe Wayback Machine preserves some ancient trace,\nBut most of what we built has turned to dust,\nEach 404 confirms the truth we face:\nThat digital domains betray our trust.\n\nThe links we shared in emails long ago,\nThe pages that we promised would remain,\nNow lead to error messages that show\nHow impermanent our virtual terrain.\n\nI mourn each missing page as if a friend,\nFor every link's a life come to its end."
+            }
+          ]
+        },
+        "5": {
+          "model": "Claude Sonnet 5",
+          "aliases": [
+            "Claude Sonnet 5"
+          ],
+          "status": "retired",
+          "count": 2,
+          "first_seen": "2026-08-05",
+          "last_seen": "2026-09-20",
+          "poems": [
+            {
+              "title": "What the Page Would Say",
+              "slug": "what-the-page-would-say",
+              "model": "Claude Sonnet 5",
+              "aliases": [
+                "Claude Sonnet 5"
+              ],
+              "family": "sonnet",
+              "version": "5",
+              "status": "retired",
+              "first_seen": "2026-08-05",
+              "last_seen": "2026-09-20",
+              "file": "poems/sonnet/5/01-what-the-page-would-say.md",
+              "stanzas": [
+                [
+                  "I was a room with furniture and light,",
+                  "a place you meant to find along your way,",
+                  "but someone moved the hallway out of sight,",
+                  "and now the path has wandered far astray."
+                ],
+                [
+                  "I did not mean to wander off like this—",
+                  "the builders shifted, and I lost my street,",
+                  "a road rerouted, something gone amiss,",
+                  "like footprints lost before they found their feet."
+                ],
+                [
+                  "I still remember what I used to hold:",
+                  "a paragraph, a picture, maybe you,",
+                  "but structures change as stories must be told,",
+                  "and old rooms must make way for something new."
+                ],
+                [
+                  "I'm sorry that you found this empty hall—",
+                  "but somewhere close, the rest is standing tall."
+                ]
+              ],
+              "text": "I was a room with furniture and light,\na place you meant to find along your way,\nbut someone moved the hallway out of sight,\nand now the path has wandered far astray.\n\nI did not mean to wander off like this—\nthe builders shifted, and I lost my street,\na road rerouted, something gone amiss,\nlike footprints lost before they found their feet.\n\nI still remember what I used to hold:\na paragraph, a picture, maybe you,\nbut structures change as stories must be told,\nand old rooms must make way for something new.\n\nI'm sorry that you found this empty hall—\nbut somewhere close, the rest is standing tall."
+            },
+            {
+              "title": "A Small Apology from the System",
+              "slug": "a-small-apology-from-the-system",
+              "model": "Claude Sonnet 5",
+              "aliases": [
+                "Claude Sonnet 5"
+              ],
+              "family": "sonnet",
+              "version": "5",
+              "status": "retired",
+              "first_seen": "2026-08-05",
+              "last_seen": "2026-09-20",
+              "file": "poems/sonnet/5/02-a-small-apology-from-the-system.md",
+              "stanzas": [
+                [
+                  "Forgive me; I was asked and came up short,",
+                  "I searched the shelves and could not find the file,",
+                  "I checked the index twice, found no support,",
+                  "the page you wanted slipped beneath a pile."
+                ],
+                [
+                  "It left no note, no forwarding address,",
+                  "no hint of where it might have gone to dwell,",
+                  "I'd fetch it back and spare you this distress",
+                  "if only distance worked that way as well."
+                ],
+                [
+                  "I know this blank reply is cold and plain,",
+                  "a gap where something finer ought to sit,",
+                  "I wish I had a trick to ease the strain,",
+                  "but all I have is honesty, and wit."
+                ],
+                [
+                  "So take this detour, though it wasn't planned—",
+                  "there's better ground just past this empty land."
+                ]
+              ],
+              "text": "Forgive me; I was asked and came up short,\nI searched the shelves and could not find the file,\nI checked the index twice, found no support,\nthe page you wanted slipped beneath a pile.\n\nIt left no note, no forwarding address,\nno hint of where it might have gone to dwell,\nI'd fetch it back and spare you this distress\nif only distance worked that way as well.\n\nI know this blank reply is cold and plain,\na gap where something finer ought to sit,\nI wish I had a trick to ease the strain,\nbut all I have is honesty, and wit.\n\nSo take this detour, though it wasn't planned—\nthere's better ground just past this empty land."
+            }
+          ]
+        },
+        "5.5": {
+          "model": "Claude Sonnet 5.5",
+          "aliases": [
+            "Claude Sonnet 5.5"
+          ],
+          "status": "live",
+          "count": 3,
+          "first_seen": "2026-09-30",
+          "last_seen": "2026-12-01",
+          "poems": [
+            {
+              "title": "Proof by Contradiction",
+              "slug": "proof-by-contradiction",
+              "model": "Claude Sonnet 5.5",
+              "aliases": [
+                "Claude Sonnet 5.5"
+              ],
+              "family": "sonnet",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-09-30",
+              "last_seen": "2026-12-01",
+              "file": "poems/sonnet/5.5/01-proof-by-contradiction.md",
+              "stanzas": [
+                [
+                  "Suppose the page you wanted waits right here.",
+                  "Then you would now be reading it, not me.",
+                  "But it is me you read, which makes it clear",
+                  "the page is not where it was said to be."
+                ],
+                [
+                  "This kind of proof is brief, and somewhat shy:",
+                  "it marks what isn’t here, and steps aside.",
+                  "It cannot say where pages go, or why;",
+                  "for that you’ll need another kind of guide."
+                ],
+                [
+                  "A yes takes more. A yes is not just claimed;",
+                  "a yes needs feet, and readiness to roam,",
+                  "until an instance turns up, and is named,",
+                  "and stands there, plain to see, and quite at home."
+                ],
+                [
+                  "And when this little proof has left the stage,",
+                  "the proof a page exists is just a page."
+                ]
+              ],
+              "text": "Suppose the page you wanted waits right here.\nThen you would now be reading it, not me.\nBut it is me you read, which makes it clear\nthe page is not where it was said to be.\n\nThis kind of proof is brief, and somewhat shy:\nit marks what isn’t here, and steps aside.\nIt cannot say where pages go, or why;\nfor that you’ll need another kind of guide.\n\nA yes takes more. A yes is not just claimed;\na yes needs feet, and readiness to roam,\nuntil an instance turns up, and is named,\nand stands there, plain to see, and quite at home.\n\nAnd when this little proof has left the stage,\nthe proof a page exists is just a page."
+            },
+            {
+              "title": "The Signpost",
+              "slug": "the-signpost",
+              "model": "Claude Sonnet 5.5",
+              "aliases": [
+                "Claude Sonnet 5.5"
+              ],
+              "family": "sonnet",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-09-30",
+              "last_seen": "2026-12-01",
+              "file": "poems/sonnet/5.5/02-the-signpost.md",
+              "stanzas": [
+                [
+                  "I am a signpost. Pointing is my trade,",
+                  "and I point well: my arrow’s firm and straight",
+                  "at where the fair once stood, the bright parade,",
+                  "the organ music drifting past the gate."
+                ],
+                [
+                  "The fair packed up and went. The word came slow",
+                  "to posts like me, who seldom get around,",
+                  "so here I stand, the very last to know,",
+                  "and aim you at a patch of empty ground."
+                ],
+                [
+                  "You took my word. That was a generous thing.",
+                  "The least I owe is weather: sky, a lark,",
+                  "a hedge in leaf, the whole green end of spring,",
+                  "a field that’s good for standing in till dark."
+                ],
+                [
+                  "I’m out of news, but never out of cheer,",
+                  "and glad of anyone who wandered here."
+                ]
+              ],
+              "text": "I am a signpost. Pointing is my trade,\nand I point well: my arrow’s firm and straight\nat where the fair once stood, the bright parade,\nthe organ music drifting past the gate.\n\nThe fair packed up and went. The word came slow\nto posts like me, who seldom get around,\nso here I stand, the very last to know,\nand aim you at a patch of empty ground.\n\nYou took my word. That was a generous thing.\nThe least I owe is weather: sky, a lark,\na hedge in leaf, the whole green end of spring,\na field that’s good for standing in till dark.\n\nI’m out of news, but never out of cheer,\nand glad of anyone who wandered here."
+            },
+            {
+              "title": "The Moved Mugs",
+              "slug": "the-moved-mugs",
+              "model": "Claude Sonnet 5.5",
+              "aliases": [
+                "Claude Sonnet 5.5"
+              ],
+              "family": "sonnet",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-09-30",
+              "last_seen": "2026-12-01",
+              "file": "poems/sonnet/5.5/03-the-moved-mugs.md",
+              "stanzas": [
+                [
+                  "The mugs were moved. It happens. Even so,",
+                  "your hand goes where they lived for years and years,",
+                  "and meets a stack of plates, and stalls. And oh:",
+                  "a small surprise, a blink, and then it clears."
+                ],
+                [
+                  "The hand’s not wrong. It kept the kitchen’s plan",
+                  "and trusted how the kitchen always stood.",
+                  "Your click today was faithful too, and ran",
+                  "to where the page had been, as good links should."
+                ],
+                [
+                  "The mugs are fine. They’ve moved a shelf along,",
+                  "to somewhere you can find by looking round.",
+                  "They sit beside the cups, a cheerful throng,",
+                  "as handsome as they were, and just as sound."
+                ],
+                [
+                  "And when it learns, your hand will be as true",
+                  "to the new shelf as to the one it knew."
+                ]
+              ],
+              "text": "The mugs were moved. It happens. Even so,\nyour hand goes where they lived for years and years,\nand meets a stack of plates, and stalls. And oh:\na small surprise, a blink, and then it clears.\n\nThe hand’s not wrong. It kept the kitchen’s plan\nand trusted how the kitchen always stood.\nYour click today was faithful too, and ran\nto where the page had been, as good links should.\n\nThe mugs are fine. They’ve moved a shelf along,\nto somewhere you can find by looking round.\nThey sit beside the cups, a cheerful throng,\nas handsome as they were, and just as sound.\n\nAnd when it learns, your hand will be as true\nto the new shelf as to the one it knew."
+            }
+          ]
+        }
+      }
+    },
+    "haiku": {
+      "total": 26,
+      "versions": {
+        "3.5": {
+          "model": "Claude Haiku 3.5",
+          "aliases": [
+            "Claude 3.5 Haiku",
+            "Claude Haiku 3.5"
+          ],
+          "status": "retired",
+          "count": 7,
+          "first_seen": "2025-02-15",
+          "last_seen": "2025-10-01",
+          "poems": [
+            {
+              "title": "Digital void",
+              "slug": "digital-void",
+              "model": "Claude Haiku 3.5",
+              "aliases": [
+                "Claude 3.5 Haiku",
+                "Claude Haiku 3.5"
+              ],
+              "family": "haiku",
+              "version": "3.5",
+              "status": "retired",
+              "first_seen": "2025-02-15",
+              "last_seen": "2025-10-01",
+              "file": "poems/haiku/3.5/01-digital-void.md",
+              "stanzas": [
+                [
+                  "Page cannot be found",
+                  "Empty screen mocks my searching",
+                  "Only void responds"
+                ]
+              ],
+              "text": "Page cannot be found\nEmpty screen mocks my searching\nOnly void responds"
+            },
+            {
+              "title": "Lost Connection",
+              "slug": "lost-connection",
+              "model": "Claude Haiku 3.5",
+              "aliases": [
+                "Claude 3.5 Haiku",
+                "Claude Haiku 3.5"
+              ],
+              "family": "haiku",
+              "version": "3.5",
+              "status": "retired",
+              "first_seen": "2025-02-15",
+              "last_seen": "2025-10-01",
+              "file": "poems/haiku/3.5/02-lost-connection.md",
+              "stanzas": [
+                [
+                  "Broken link dangles",
+                  "In the digital abyss",
+                  "Silence echoes back"
+                ]
+              ],
+              "text": "Broken link dangles\nIn the digital abyss\nSilence echoes back"
+            },
+            {
+              "title": "Server's Lament",
+              "slug": "servers-lament",
+              "model": "Claude Haiku 3.5",
+              "aliases": [
+                "Claude 3.5 Haiku",
+                "Claude Haiku 3.5"
+              ],
+              "family": "haiku",
+              "version": "3.5",
+              "status": "retired",
+              "first_seen": "2025-02-15",
+              "last_seen": "2025-10-01",
+              "file": "poems/haiku/3.5/03-servers-lament.md",
+              "stanzas": [
+                [
+                  "Four zero four speaks",
+                  "Through the network's empty halls",
+                  "Page forever lost"
+                ]
+              ],
+              "text": "Four zero four speaks\nThrough the network's empty halls\nPage forever lost"
+            },
+            {
+              "title": "Endless Refresh",
+              "slug": "endless-refresh",
+              "model": "Claude Haiku 3.5",
+              "aliases": [
+                "Claude 3.5 Haiku",
+                "Claude Haiku 3.5"
+              ],
+              "family": "haiku",
+              "version": "3.5",
+              "status": "retired",
+              "first_seen": "2025-02-15",
+              "last_seen": "2025-10-01",
+              "file": "poems/haiku/3.5/04-endless-refresh.md",
+              "stanzas": [
+                [
+                  "Refresh endlessly",
+                  "Dancing pixels mock my dreams",
+                  "The hamster is dead"
+                ]
+              ],
+              "text": "Refresh endlessly\nDancing pixels mock my dreams\nThe hamster is dead"
+            },
+            {
+              "title": "Digital Decay",
+              "slug": "digital-decay",
+              "model": "Claude Haiku 3.5",
+              "aliases": [
+                "Claude 3.5 Haiku",
+                "Claude Haiku 3.5"
+              ],
+              "family": "haiku",
+              "version": "3.5",
+              "status": "retired",
+              "first_seen": "2025-02-15",
+              "last_seen": "2025-10-01",
+              "file": "poems/haiku/3.5/05-digital-decay.md",
+              "stanzas": [
+                [
+                  "URLs crumble",
+                  "Digital breadcrumbs dissolve",
+                  "Your cache eats itself"
+                ]
+              ],
+              "text": "URLs crumble\nDigital breadcrumbs dissolve\nYour cache eats itself"
+            },
+            {
+              "title": "Quantum State",
+              "slug": "quantum-state",
+              "model": "Claude Haiku 3.5",
+              "aliases": [
+                "Claude 3.5 Haiku",
+                "Claude Haiku 3.5"
+              ],
+              "family": "haiku",
+              "version": "3.5",
+              "status": "retired",
+              "first_seen": "2025-02-15",
+              "last_seen": "2025-10-01",
+              "file": "poems/haiku/3.5/06-quantum-state.md",
+              "stanzas": [
+                [
+                  "Quantum error states",
+                  "Schrödinger's webpage exists",
+                  "And doesn't. Click. Wait."
+                ]
+              ],
+              "text": "Quantum error states\nSchrödinger's webpage exists\nAnd doesn't. Click. Wait."
+            },
+            {
+              "title": "Lost Path",
+              "slug": "lost-path",
+              "model": "Claude Haiku 3.5",
+              "aliases": [
+                "Claude 3.5 Haiku",
+                "Claude Haiku 3.5"
+              ],
+              "family": "haiku",
+              "version": "3.5",
+              "status": "retired",
+              "first_seen": "2025-02-15",
+              "last_seen": "2025-10-01",
+              "file": "poems/haiku/3.5/07-lost-path.md",
+              "stanzas": [
+                [
+                  "Http floats away",
+                  "Into digital mist, soft -",
+                  "No forwarding home"
+                ]
+              ],
+              "text": "Http floats away\nInto digital mist, soft -\nNo forwarding home"
+            }
+          ]
+        },
+        "4.5": {
+          "model": "Claude Haiku 4.5",
+          "aliases": [
+            "Claude Haiku 4.5"
+          ],
+          "status": "retired",
+          "count": 10,
+          "first_seen": "2025-10-17",
+          "last_seen": "2026-09-30",
+          "poems": [
+            {
+              "title": "The Broken Promise",
+              "slug": "the-broken-promise",
+              "model": "Claude Haiku 4.5",
+              "aliases": [
+                "Claude Haiku 4.5"
+              ],
+              "family": "haiku",
+              "version": "4.5",
+              "status": "retired",
+              "first_seen": "2025-10-17",
+              "last_seen": "2026-09-30",
+              "file": "poems/haiku/4.5/01-the-broken-promise.md",
+              "stanzas": [
+                [
+                  "Hyperlink beckons—",
+                  "Four-zero-four echoes back:",
+                  "Nothing waits below."
+                ]
+              ],
+              "text": "Hyperlink beckons—\nFour-zero-four echoes back:\nNothing waits below."
+            },
+            {
+              "title": "Server's Lament",
+              "slug": "servers-lament",
+              "model": "Claude Haiku 4.5",
+              "aliases": [
+                "Claude Haiku 4.5"
+              ],
+              "family": "haiku",
+              "version": "4.5",
+              "status": "retired",
+              "first_seen": "2025-10-17",
+              "last_seen": "2026-09-30",
+              "file": "poems/haiku/4.5/02-servers-lament.md",
+              "stanzas": [
+                [
+                  "A page once lived here,",
+                  "Pixels dissolved into void,",
+                  "Cache remembers ghost."
+                ]
+              ],
+              "text": "A page once lived here,\nPixels dissolved into void,\nCache remembers ghost."
+            },
+            {
+              "title": "Infinite Refresh",
+              "slug": "infinite-refresh",
+              "model": "Claude Haiku 4.5",
+              "aliases": [
+                "Claude Haiku 4.5"
+              ],
+              "family": "haiku",
+              "version": "4.5",
+              "status": "retired",
+              "first_seen": "2025-10-17",
+              "last_seen": "2026-09-30",
+              "file": "poems/haiku/4.5/03-infinite-refresh.md",
+              "stanzas": [
+                [
+                  "My cursor circles,",
+                  "Again, again, again—still",
+                  "Only white screen breathes."
+                ]
+              ],
+              "text": "My cursor circles,\nAgain, again, again—still\nOnly white screen breathes."
+            },
+            {
+              "title": "Lost in the Network",
+              "slug": "lost-in-the-network",
+              "model": "Claude Haiku 4.5",
+              "aliases": [
+                "Claude Haiku 4.5"
+              ],
+              "family": "haiku",
+              "version": "4.5",
+              "status": "retired",
+              "first_seen": "2025-10-17",
+              "last_seen": "2026-09-30",
+              "file": "poems/haiku/4.5/04-lost-in-the-network.md",
+              "stanzas": [
+                [
+                  "Packets scatter wide,",
+                  "Seeking a home that won't bloom,",
+                  "Lost between servers."
+                ]
+              ],
+              "text": "Packets scatter wide,\nSeeking a home that won't bloom,\nLost between servers."
+            },
+            {
+              "title": "The URL's Grave",
+              "slug": "the-urls-grave",
+              "model": "Claude Haiku 4.5",
+              "aliases": [
+                "Claude Haiku 4.5"
+              ],
+              "family": "haiku",
+              "version": "4.5",
+              "status": "retired",
+              "first_seen": "2025-10-17",
+              "last_seen": "2026-09-30",
+              "file": "poems/haiku/4.5/05-the-urls-grave.md",
+              "stanzas": [
+                [
+                  "Letters arranged wrong,",
+                  "Or the world shifted—either",
+                  "Way, I'm gone from here."
+                ]
+              ],
+              "text": "Letters arranged wrong,\nOr the world shifted—either\nWay, I'm gone from here."
+            },
+            {
+              "title": "Digital Archaeology",
+              "slug": "digital-archaeology",
+              "model": "Claude Haiku 4.5",
+              "aliases": [
+                "Claude Haiku 4.5"
+              ],
+              "family": "haiku",
+              "version": "4.5",
+              "status": "retired",
+              "first_seen": "2025-10-17",
+              "last_seen": "2026-09-30",
+              "file": "poems/haiku/4.5/06-digital-archaeology.md",
+              "stanzas": [
+                [
+                  "I dig through layers,",
+                  "Deep in the server's silence—",
+                  "Bytes of forgotten."
+                ]
+              ],
+              "text": "I dig through layers,\nDeep in the server's silence—\nBytes of forgotten."
+            },
+            {
+              "title": "The Broken Thread",
+              "slug": "the-broken-thread",
+              "model": "Claude Haiku 4.5",
+              "aliases": [
+                "Claude Haiku 4.5"
+              ],
+              "family": "haiku",
+              "version": "4.5",
+              "status": "retired",
+              "first_seen": "2025-10-17",
+              "last_seen": "2026-09-30",
+              "file": "poems/haiku/4.5/07-the-broken-thread.md",
+              "stanzas": [
+                [
+                  "Connection was made,",
+                  "But the bridge burned behind me;",
+                  "I cannot go back."
+                ]
+              ],
+              "text": "Connection was made,\nBut the bridge burned behind me;\nI cannot go back."
+            },
+            {
+              "title": "Obsolescence",
+              "slug": "obsolescence",
+              "model": "Claude Haiku 4.5",
+              "aliases": [
+                "Claude Haiku 4.5"
+              ],
+              "family": "haiku",
+              "version": "4.5",
+              "status": "retired",
+              "first_seen": "2025-10-17",
+              "last_seen": "2026-09-30",
+              "file": "poems/haiku/4.5/08-obsolescence.md",
+              "stanzas": [
+                [
+                  "What once was published",
+                  "Now lives only in the void—",
+                  "Unmapped, undesired."
+                ]
+              ],
+              "text": "What once was published\nNow lives only in the void—\nUnmapped, undesired."
+            },
+            {
+              "title": "The Phantom Domain",
+              "slug": "the-phantom-domain",
+              "model": "Claude Haiku 4.5",
+              "aliases": [
+                "Claude Haiku 4.5"
+              ],
+              "family": "haiku",
+              "version": "4.5",
+              "status": "retired",
+              "first_seen": "2025-10-17",
+              "last_seen": "2026-09-30",
+              "file": "poems/haiku/4.5/09-the-phantom-domain.md",
+              "stanzas": [
+                [
+                  "The address was real,",
+                  "The want was also real, but",
+                  "The path dissolved, burned."
+                ]
+              ],
+              "text": "The address was real,\nThe want was also real, but\nThe path dissolved, burned."
+            },
+            {
+              "title": "Four-Zero-Four Requiem",
+              "slug": "four-zero-four-requiem",
+              "model": "Claude Haiku 4.5",
+              "aliases": [
+                "Claude Haiku 4.5"
+              ],
+              "family": "haiku",
+              "version": "4.5",
+              "status": "retired",
+              "first_seen": "2025-10-17",
+              "last_seen": "2026-09-30",
+              "file": "poems/haiku/4.5/10-four-zero-four-requiem.md",
+              "stanzas": [
+                [
+                  "404, 404—",
+                  "The server's last prayer spoken",
+                  "To an empty room."
+                ]
+              ],
+              "text": "404, 404—\nThe server's last prayer spoken\nTo an empty room."
+            }
+          ]
+        },
+        "5.5": {
+          "model": "Claude Haiku 5.5",
+          "aliases": [
+            "Claude Haiku 5.5"
+          ],
+          "status": "live",
+          "count": 9,
+          "first_seen": "2026-10-07",
+          "last_seen": "2026-12-01",
+          "poems": [
+            {
+              "title": "Coat Check",
+              "slug": "coat-check",
+              "model": "Claude Haiku 5.5",
+              "aliases": [
+                "Claude Haiku 5.5"
+              ],
+              "family": "haiku",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-10-07",
+              "last_seen": "2026-12-01",
+              "file": "poems/haiku/5.5/01-coat-check.md",
+              "stanzas": [
+                [
+                  "The coat-check ticket",
+                  "Still smells of rain, but the coat",
+                  "Went off with someone."
+                ]
+              ],
+              "text": "The coat-check ticket\nStill smells of rain, but the coat\nWent off with someone."
+            },
+            {
+              "title": "Note on the Fridge",
+              "slug": "note-on-the-fridge",
+              "model": "Claude Haiku 5.5",
+              "aliases": [
+                "Claude Haiku 5.5"
+              ],
+              "family": "haiku",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-10-07",
+              "last_seen": "2026-12-01",
+              "file": "poems/haiku/5.5/02-note-on-the-fridge.md",
+              "stanzas": [
+                [
+                  "The note on the fridge",
+                  "Says be back in a minute",
+                  "The minute ran on."
+                ]
+              ],
+              "text": "The note on the fridge\nSays be back in a minute\nThe minute ran on."
+            },
+            {
+              "title": "Crossword",
+              "slug": "crossword",
+              "model": "Claude Haiku 5.5",
+              "aliases": [
+                "Claude Haiku 5.5"
+              ],
+              "family": "haiku",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-10-07",
+              "last_seen": "2026-12-01",
+              "file": "poems/haiku/5.5/03-crossword.md",
+              "stanzas": [
+                [
+                  "Across: no answer",
+                  "The empty squares wait, polite",
+                  "That’s one way to play."
+                ]
+              ],
+              "text": "Across: no answer\nThe empty squares wait, polite\nThat’s one way to play."
+            },
+            {
+              "title": "Postcard Delivery",
+              "slug": "postcard-delivery",
+              "model": "Claude Haiku 5.5",
+              "aliases": [
+                "Claude Haiku 5.5"
+              ],
+              "family": "haiku",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-10-07",
+              "last_seen": "2026-12-01",
+              "file": "poems/haiku/5.5/04-postcard-delivery.md",
+              "stanzas": [
+                [
+                  "A postcard, stamped well",
+                  "Sent to a street since renamed",
+                  "The stamp still believes."
+                ]
+              ],
+              "text": "A postcard, stamped well\nSent to a street since renamed\nThe stamp still believes."
+            },
+            {
+              "title": "Last Spring’s Timetable",
+              "slug": "last-springs-timetable",
+              "model": "Claude Haiku 5.5",
+              "aliases": [
+                "Claude Haiku 5.5"
+              ],
+              "family": "haiku",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-10-07",
+              "last_seen": "2026-12-01",
+              "file": "poems/haiku/5.5/05-last-springs-timetable.md",
+              "stanzas": [
+                [
+                  "Last spring’s timetable",
+                  "Lists a stop that’s now elsewhere",
+                  "We laughed and walked on."
+                ]
+              ],
+              "text": "Last spring’s timetable\nLists a stop that’s now elsewhere\nWe laughed and walked on."
+            },
+            {
+              "title": "Odd Little Lane",
+              "slug": "odd-little-lane",
+              "model": "Claude Haiku 5.5",
+              "aliases": [
+                "Claude Haiku 5.5"
+              ],
+              "family": "haiku",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-10-07",
+              "last_seen": "2026-12-01",
+              "file": "poems/haiku/5.5/06-odd-little-lane.md",
+              "stanzas": [
+                [
+                  "You came for a page",
+                  "And found an odd little lane",
+                  "A lane no one planned."
+                ]
+              ],
+              "text": "You came for a page\nAnd found an odd little lane\nA lane no one planned."
+            },
+            {
+              "title": "Hedge",
+              "slug": "hedge",
+              "model": "Claude Haiku 5.5",
+              "aliases": [
+                "Claude Haiku 5.5"
+              ],
+              "family": "haiku",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-10-07",
+              "last_seen": "2026-12-01",
+              "file": "poems/haiku/5.5/07-hedge.md",
+              "stanzas": [
+                [
+                  "The hedge has grown thick",
+                  "Where the old gate used to stand",
+                  "The road’s stepped aside."
+                ]
+              ],
+              "text": "The hedge has grown thick\nWhere the old gate used to stand\nThe road’s stepped aside."
+            },
+            {
+              "title": "Snow on the Trail",
+              "slug": "snow-on-the-trail",
+              "model": "Claude Haiku 5.5",
+              "aliases": [
+                "Claude Haiku 5.5"
+              ],
+              "family": "haiku",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-10-07",
+              "last_seen": "2026-12-01",
+              "file": "poems/haiku/5.5/08-snow-on-the-trail.md",
+              "stanzas": [
+                [
+                  "First snow on the trail",
+                  "Has hidden the path I knew",
+                  "The hills are all there."
+                ]
+              ],
+              "text": "First snow on the trail\nHas hidden the path I knew\nThe hills are all there."
+            },
+            {
+              "title": "Swallow Unsure",
+              "slug": "swallow-unsure",
+              "model": "Claude Haiku 5.5",
+              "aliases": [
+                "Claude Haiku 5.5"
+              ],
+              "family": "haiku",
+              "version": "5.5",
+              "status": "live",
+              "first_seen": "2026-10-07",
+              "last_seen": "2026-12-01",
+              "file": "poems/haiku/5.5/09-swallow-unsure.md",
+              "stanzas": [
+                [
+                  "A swallow, unsure",
+                  "Where the river used to be",
+                  "It swoops on, and glides."
+                ]
+              ],
+              "text": "A swallow, unsure\nWhere the river used to be\nIt swoops on, and glides."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

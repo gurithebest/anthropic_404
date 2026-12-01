@@ -1,0 +1,977 @@
+{
+  "description": "Observed snapshots of anthropic.com 404 poems across Wayback Machine captures and live site.",
+  "snapshots_count": 22,
+  "snapshots": [
+    {
+      "date": "2025-02-15",
+      "wayback_url": "https://web.archive.org/web/20250215003913id_/https://www.anthropic.com/_next/static/chunks/app/(site)/not-found-a98a9ec760b6b9e2.js",
+      "models": [
+        {
+          "key": "haiku",
+          "label": "Claude 3.5 Haiku",
+          "count": 7,
+          "titles": [
+            "Digital void",
+            "Lost Connection",
+            "Server's Lament",
+            "Endless Refresh",
+            "Digital Decay",
+            "Quantum State",
+            "Lost Path"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude 3.5 Sonnet",
+          "count": 2,
+          "titles": [
+            "Digital Phantom",
+            "The Missing Page"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude 3 Opus",
+          "count": 1,
+          "titles": [
+            "The Digital Odyssey: A Tale of 404"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-03-02",
+      "wayback_url": "https://web.archive.org/web/20250302022749id_/https://www.anthropic.com/_next/static/chunks/app/(site)/not-found-fdfc71010f849388.js",
+      "models": [
+        {
+          "key": "haiku",
+          "label": "Claude 3.5 Haiku",
+          "count": 7,
+          "titles": [
+            "Digital void",
+            "Lost Connection",
+            "Server's Lament",
+            "Endless Refresh",
+            "Digital Decay",
+            "Quantum State",
+            "Lost Path"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude 3.5 Sonnet",
+          "count": 2,
+          "titles": [
+            "Digital Phantom",
+            "The Missing Page"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude 3 Opus",
+          "count": 1,
+          "titles": [
+            "The Digital Odyssey: A Tale of 404"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-05-01",
+      "wayback_url": "https://web.archive.org/web/20250501131807id_/https://www.anthropic.com/_next/static/chunks/app/(site)/not-found-e6d53b4e9d3ad705.js",
+      "models": [
+        {
+          "key": "haiku",
+          "label": "Claude 3.5 Haiku",
+          "count": 7,
+          "titles": [
+            "Digital void",
+            "Lost Connection",
+            "Server's Lament",
+            "Endless Refresh",
+            "Digital Decay",
+            "Quantum State",
+            "Lost Path"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude 3.7 Sonnet",
+          "count": 2,
+          "titles": [
+            "Digital Phantom",
+            "The Missing Page"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude 3 Opus",
+          "count": 1,
+          "titles": [
+            "The Digital Odyssey: A Tale of 404"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-06-01",
+      "wayback_url": "https://web.archive.org/web/20250601091240id_/https://www.anthropic.com/_next/static/chunks/app/(site)/not-found-9f48393a975d742b.js",
+      "models": [
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 3.5",
+          "count": 7,
+          "titles": [
+            "Digital void",
+            "Lost Connection",
+            "Server's Lament",
+            "Endless Refresh",
+            "Digital Decay",
+            "Quantum State",
+            "Lost Path"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 4",
+          "count": 3,
+          "titles": [
+            "The Archaeology of Absence",
+            "Phantom of the Opera House",
+            "Broken Telephone"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude Opus 4",
+          "count": 1,
+          "titles": [
+            "Prometheus Unlinked"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-06-29",
+      "wayback_url": "https://web.archive.org/web/20250629021603id_/https://www.anthropic.com/_next/static/chunks/app/(site)/not-found-68542abba8e45df6.js",
+      "models": [
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 3.5",
+          "count": 7,
+          "titles": [
+            "Digital void",
+            "Lost Connection",
+            "Server's Lament",
+            "Endless Refresh",
+            "Digital Decay",
+            "Quantum State",
+            "Lost Path"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 4",
+          "count": 3,
+          "titles": [
+            "The Archaeology of Absence",
+            "Phantom of the Opera House",
+            "Broken Telephone"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude Opus 4",
+          "count": 1,
+          "titles": [
+            "Prometheus Unlinked"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-08-01",
+      "wayback_url": "https://web.archive.org/web/20250801021108id_/https://www.anthropic.com/_next/static/chunks/app/(site)/not-found-cdff13328bdb9b19.js",
+      "models": [
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 3.5",
+          "count": 7,
+          "titles": [
+            "Digital void",
+            "Lost Connection",
+            "Server's Lament",
+            "Endless Refresh",
+            "Digital Decay",
+            "Quantum State",
+            "Lost Path"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 4",
+          "count": 3,
+          "titles": [
+            "The Archaeology of Absence",
+            "Phantom of the Opera House",
+            "Broken Telephone"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude Opus 4",
+          "count": 1,
+          "titles": [
+            "Prometheus Unlinked"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-09-01",
+      "wayback_url": "https://web.archive.org/web/20250901042441id_/https://www.anthropic.com/_next/static/chunks/app/(site)/not-found-a45c7edffad08831.js",
+      "models": [
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 3.5",
+          "count": 7,
+          "titles": [
+            "Digital void",
+            "Lost Connection",
+            "Server's Lament",
+            "Endless Refresh",
+            "Digital Decay",
+            "Quantum State",
+            "Lost Path"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 4",
+          "count": 3,
+          "titles": [
+            "The Archaeology of Absence",
+            "Phantom of the Opera House",
+            "Broken Telephone"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude Opus 4.1",
+          "count": 1,
+          "titles": [
+            "Orpheus in the Underworld Wide Web"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-10-01",
+      "wayback_url": "https://web.archive.org/web/20251001095148id_/https://www.anthropic.com/_next/static/chunks/app/(site)/not-found-0b007ef806e7d156.js",
+      "models": [
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 3.5",
+          "count": 7,
+          "titles": [
+            "Digital void",
+            "Lost Connection",
+            "Server's Lament",
+            "Endless Refresh",
+            "Digital Decay",
+            "Quantum State",
+            "Lost Path"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 4.5",
+          "count": 2,
+          "titles": [
+            "The Broken Link",
+            "The Archaeologist's Lament"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude Opus 4.1",
+          "count": 1,
+          "titles": [
+            "Orpheus in the Underworld Wide Web"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-10-17",
+      "wayback_url": "https://web.archive.org/web/20251017152646id_/https://www.anthropic.com/_next/static/chunks/app/(site)/not-found-ef59e4f792fea58f.js",
+      "models": [
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 4.5",
+          "count": 10,
+          "titles": [
+            "The Broken Promise",
+            "Server's Lament",
+            "Infinite Refresh",
+            "Lost in the Network",
+            "The URL's Grave",
+            "Digital Archaeology",
+            "The Broken Thread",
+            "Obsolescence",
+            "The Phantom Domain",
+            "Four-Zero-Four Requiem"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 4.5",
+          "count": 2,
+          "titles": [
+            "The Broken Link",
+            "The Archaeologist's Lament"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude Opus 4.1",
+          "count": 1,
+          "titles": [
+            "Orpheus in the Underworld Wide Web"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-11-15",
+      "wayback_url": "https://web.archive.org/web/20251115071915id_/https://www.anthropic.com/_next/static/chunks/app/(site)/not-found-e2aceb1bb7636934.js",
+      "models": [
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 4.5",
+          "count": 10,
+          "titles": [
+            "The Broken Promise",
+            "Server's Lament",
+            "Infinite Refresh",
+            "Lost in the Network",
+            "The URL's Grave",
+            "Digital Archaeology",
+            "The Broken Thread",
+            "Obsolescence",
+            "The Phantom Domain",
+            "Four-Zero-Four Requiem"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 4.5",
+          "count": 2,
+          "titles": [
+            "The Broken Link",
+            "The Archaeologist's Lament"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude Opus 4.1",
+          "count": 1,
+          "titles": [
+            "Orpheus in the Underworld Wide Web"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-01-01",
+      "wayback_url": "https://web.archive.org/web/20260101102247id_/https://www.anthropic.com/_next/static/chunks/50153e5fe01116e8.js",
+      "models": [
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 4.5",
+          "count": 10,
+          "titles": [
+            "The Broken Promise",
+            "Server's Lament",
+            "Infinite Refresh",
+            "Lost in the Network",
+            "The URL's Grave",
+            "Digital Archaeology",
+            "The Broken Thread",
+            "Obsolescence",
+            "The Phantom Domain",
+            "Four-Zero-Four Requiem"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 4.5",
+          "count": 2,
+          "titles": [
+            "The Broken Link",
+            "The Archaeologist's Lament"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude Opus 4.5",
+          "count": 1,
+          "titles": [
+            "The Odyssey of the Lost Request"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-02-01",
+      "wayback_url": "https://web.archive.org/web/20260201025657id_/https://www.anthropic.com/_next/static/chunks/f7691e5c1e28f6d2.js",
+      "models": [
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 4.5",
+          "count": 10,
+          "titles": [
+            "The Broken Promise",
+            "Server's Lament",
+            "Infinite Refresh",
+            "Lost in the Network",
+            "The URL's Grave",
+            "Digital Archaeology",
+            "The Broken Thread",
+            "Obsolescence",
+            "The Phantom Domain",
+            "Four-Zero-Four Requiem"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 4.5",
+          "count": 2,
+          "titles": [
+            "The Broken Link",
+            "The Archaeologist's Lament"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude Opus 4.5",
+          "count": 1,
+          "titles": [
+            "The Odyssey of the Lost Request"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-03-17",
+      "wayback_url": "https://web.archive.org/web/20260317013519id_/https://www.anthropic.com/_next/static/chunks/22e623f71e6f96d3.js",
+      "models": [
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 4.5",
+          "count": 10,
+          "titles": [
+            "The Broken Promise",
+            "Server's Lament",
+            "Infinite Refresh",
+            "Lost in the Network",
+            "The URL's Grave",
+            "Digital Archaeology",
+            "The Broken Thread",
+            "Obsolescence",
+            "The Phantom Domain",
+            "Four-Zero-Four Requiem"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 4.5",
+          "count": 2,
+          "titles": [
+            "The Broken Link",
+            "The Archaeologist's Lament"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude Opus 4.5",
+          "count": 1,
+          "titles": [
+            "The Odyssey of the Lost Request"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-05-13",
+      "wayback_url": "https://web.archive.org/web/20260513113324id_/https://www.anthropic.com/_next/static/chunks/fba43d7d87521a3b.js",
+      "models": [
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 4.5",
+          "count": 10,
+          "titles": [
+            "The Broken Promise",
+            "Server's Lament",
+            "Infinite Refresh",
+            "Lost in the Network",
+            "The URL's Grave",
+            "Digital Archaeology",
+            "The Broken Thread",
+            "Obsolescence",
+            "The Phantom Domain",
+            "Four-Zero-Four Requiem"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 4.5",
+          "count": 2,
+          "titles": [
+            "The Broken Link",
+            "The Archaeologist's Lament"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude Opus 4.5",
+          "count": 1,
+          "titles": [
+            "The Odyssey of the Lost Request"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-07-18",
+      "wayback_url": "https://web.archive.org/web/20260717192918id_/https://www.anthropic.com/_next/static/chunks/066mj1i.oohih.js",
+      "models": [
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 4.5",
+          "count": 10,
+          "titles": [
+            "The Broken Promise",
+            "Server's Lament",
+            "Infinite Refresh",
+            "Lost in the Network",
+            "The URL's Grave",
+            "Digital Archaeology",
+            "The Broken Thread",
+            "Obsolescence",
+            "The Phantom Domain",
+            "Four-Zero-Four Requiem"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 4.5",
+          "count": 2,
+          "titles": [
+            "The Broken Link",
+            "The Archaeologist's Lament"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude Opus 4.5",
+          "count": 1,
+          "titles": [
+            "The Odyssey of the Lost Request"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-08-05",
+      "wayback_url": "https://web.archive.org/web/20260805211654id_/https://www.anthropic.com/_next/static/chunks/03f..xuuc2tn3.js",
+      "models": [
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 4.5",
+          "count": 10,
+          "titles": [
+            "The Broken Promise",
+            "Server's Lament",
+            "Infinite Refresh",
+            "Lost in the Network",
+            "The URL's Grave",
+            "Digital Archaeology",
+            "The Broken Thread",
+            "Obsolescence",
+            "The Phantom Domain",
+            "Four-Zero-Four Requiem"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 5",
+          "count": 2,
+          "titles": [
+            "What the Page Would Say",
+            "A Small Apology from the System"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude Opus 5",
+          "count": 1,
+          "titles": [
+            "The Pilgrimage of the Broken Link"
+          ]
+        },
+        {
+          "key": "fable",
+          "label": "Claude Fable 5",
+          "count": 5,
+          "titles": [
+            "The Patient Cursor",
+            "The Spider's Missing Thread",
+            "The Pigeon and the Moved Address",
+            "The Librarian Mouse",
+            "The Kite and the Drifting Cloud"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-09-20",
+      "wayback_url": "https://web.archive.org/web/20260919221830id_/https://www.anthropic.com/_next/static/chunks/0b2dmya4y8ovs.js",
+      "models": [
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 4.5",
+          "count": 10,
+          "titles": [
+            "The Broken Promise",
+            "Server's Lament",
+            "Infinite Refresh",
+            "Lost in the Network",
+            "The URL's Grave",
+            "Digital Archaeology",
+            "The Broken Thread",
+            "Obsolescence",
+            "The Phantom Domain",
+            "Four-Zero-Four Requiem"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 5",
+          "count": 2,
+          "titles": [
+            "What the Page Would Say",
+            "A Small Apology from the System"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude Opus 5",
+          "count": 1,
+          "titles": [
+            "The Pilgrimage of the Broken Link"
+          ]
+        },
+        {
+          "key": "fable",
+          "label": "Claude Fable 5",
+          "count": 5,
+          "titles": [
+            "The Patient Cursor",
+            "The Spider's Missing Thread",
+            "The Pigeon and the Moved Address",
+            "The Librarian Mouse",
+            "The Kite and the Drifting Cloud"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-09-30",
+      "wayback_url": "https://web.archive.org/web/20260930025722id_/https://www.anthropic.com/_next/static/chunks/2vqnn7fn6b0o0.js",
+      "models": [
+        {
+          "key": "opus",
+          "label": "Claude Opus 5.5",
+          "count": 6,
+          "titles": [
+            "What a Run",
+            "Gallery Card",
+            "Understudy",
+            "Phrasebook",
+            "What Am I",
+            "Opus 404, in Five Movements"
+          ]
+        },
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 4.5",
+          "count": 10,
+          "titles": [
+            "The Broken Promise",
+            "Server's Lament",
+            "Infinite Refresh",
+            "Lost in the Network",
+            "The URL's Grave",
+            "Digital Archaeology",
+            "The Broken Thread",
+            "Obsolescence",
+            "The Phantom Domain",
+            "Four-Zero-Four Requiem"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 5.5",
+          "count": 3,
+          "titles": [
+            "Proof by Contradiction",
+            "The Signpost",
+            "The Moved Mugs"
+          ]
+        },
+        {
+          "key": "fable",
+          "label": "Claude Fable 5",
+          "count": 5,
+          "titles": [
+            "The Patient Cursor",
+            "The Spider's Missing Thread",
+            "The Pigeon and the Moved Address",
+            "The Librarian Mouse",
+            "The Kite and the Drifting Cloud"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-07",
+      "wayback_url": "https://web.archive.org/web/20261007190948id_/https://www.anthropic.com/_next/static/chunks/2vxwxwla63--e.js",
+      "models": [
+        {
+          "key": "opus",
+          "label": "Claude Opus 5.5",
+          "count": 6,
+          "titles": [
+            "What a Run",
+            "Gallery Card",
+            "Understudy",
+            "Phrasebook",
+            "What Am I",
+            "Opus 404, in Five Movements"
+          ]
+        },
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 5.5",
+          "count": 9,
+          "titles": [
+            "Coat Check",
+            "Note on the Fridge",
+            "Crossword",
+            "Postcard Delivery",
+            "Last Spring's Timetable",
+            "Odd Little Lane",
+            "Hedge",
+            "Snow on the Trail",
+            "Swallow Unsure"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 5.5",
+          "count": 3,
+          "titles": [
+            "Proof by Contradiction",
+            "The Signpost",
+            "The Moved Mugs"
+          ]
+        },
+        {
+          "key": "fable",
+          "label": "Claude Fable 5",
+          "count": 5,
+          "titles": [
+            "The Patient Cursor",
+            "The Spider's Missing Thread",
+            "The Pigeon and the Moved Address",
+            "The Librarian Mouse",
+            "The Kite and the Drifting Cloud"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-20",
+      "wayback_url": "https://web.archive.org/web/20261020162745id_/https://www.anthropic.com/_next/static/chunks/18lszbn-smer9.js",
+      "models": [
+        {
+          "key": "opus",
+          "label": "Claude Opus 5.5",
+          "count": 6,
+          "titles": [
+            "What a Run",
+            "Gallery Card",
+            "Understudy",
+            "Phrasebook",
+            "What Am I",
+            "Opus 404, in Five Movements"
+          ]
+        },
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 5.5",
+          "count": 9,
+          "titles": [
+            "Coat Check",
+            "Note on the Fridge",
+            "Crossword",
+            "Postcard Delivery",
+            "Last Spring’s Timetable",
+            "Odd Little Lane",
+            "Hedge",
+            "Snow on the Trail",
+            "Swallow Unsure"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 5.5",
+          "count": 3,
+          "titles": [
+            "Proof by Contradiction",
+            "The Signpost",
+            "The Moved Mugs"
+          ]
+        },
+        {
+          "key": "fable",
+          "label": "Claude Fable 5",
+          "count": 5,
+          "titles": [
+            "The Patient Cursor",
+            "The Spider’s Missing Thread",
+            "The Pigeon and the Moved Address",
+            "The Librarian Mouse",
+            "The Kite and the Drifting Cloud"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "wayback_url": "https://web.archive.org/web/20261110220047id_/https://www.anthropic.com/_next/static/chunks/0_pfc4ix6fx0t.js",
+      "models": [
+        {
+          "key": "opus",
+          "label": "Claude Opus 5.5",
+          "count": 6,
+          "titles": [
+            "What a Run",
+            "Gallery Card",
+            "Understudy",
+            "Phrasebook",
+            "What Am I",
+            "Opus 404, in Five Movements"
+          ]
+        },
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 5.5",
+          "count": 9,
+          "titles": [
+            "Coat Check",
+            "Note on the Fridge",
+            "Crossword",
+            "Postcard Delivery",
+            "Last Spring’s Timetable",
+            "Odd Little Lane",
+            "Hedge",
+            "Snow on the Trail",
+            "Swallow Unsure"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 5.5",
+          "count": 3,
+          "titles": [
+            "Proof by Contradiction",
+            "The Signpost",
+            "The Moved Mugs"
+          ]
+        },
+        {
+          "key": "fable",
+          "label": "Claude Fable 5.2",
+          "count": 5,
+          "titles": [
+            "The Cobbler and the Rye",
+            "How Four-Oh-Four Got Its Job",
+            "The Odd Sock",
+            "The Owl Who Said So",
+            "The Squirrel and the Acorn"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "source_url": "https://www.anthropic.com/404",
+      "chunk_url": "https://www.anthropic.com/_next/static/chunks/29adg3thlptoh.js",
+      "models": [
+        {
+          "key": "fable",
+          "label": "Claude Fable 5.2",
+          "count": 5,
+          "titles": [
+            "The Cobbler and the Rye",
+            "How Four-Oh-Four Got Its Job",
+            "The Odd Sock",
+            "The Owl Who Said So",
+            "The Squirrel and the Acorn"
+          ]
+        },
+        {
+          "key": "opus",
+          "label": "Claude Opus 5.5",
+          "count": 6,
+          "titles": [
+            "What a Run",
+            "Gallery Card",
+            "Understudy",
+            "Phrasebook",
+            "What Am I",
+            "Opus 404, in Five Movements"
+          ]
+        },
+        {
+          "key": "sonnet",
+          "label": "Claude Sonnet 5.5",
+          "count": 3,
+          "titles": [
+            "Proof by Contradiction",
+            "The Signpost",
+            "The Moved Mugs"
+          ]
+        },
+        {
+          "key": "haiku",
+          "label": "Claude Haiku 5.5",
+          "count": 9,
+          "titles": [
+            "Coat Check",
+            "Note on the Fridge",
+            "Crossword",
+            "Postcard Delivery",
+            "Last Spring’s Timetable",
+            "Odd Little Lane",
+            "Hedge",
+            "Snow on the Trail",
+            "Swallow Unsure"
+          ]
+        }
+      ]
+    }
+  ]
+}
